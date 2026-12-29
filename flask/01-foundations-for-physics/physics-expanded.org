@@ -1,0 +1,127 @@
+#+TITLE: Mathematical Foundations for Physics
+#+STARTUP: overview
+#+FILETAGS: :physics:mathematics:
+
+* Goal
+Develop mathematical and physical intuition before returning to Giancoli's physics problem sets. Learn to interpret graphs, recognize relationships, and translate everyday situations into mathematical models.
+
+* Analytic geometry (coordinate geometry)
+- Cartesian coordinates and axes
+- Slope: rise divided by run
+- Intercepts and distance between points
+- Straight lines and curves
+- Relationship between equations and graphs
+
+Physics application: the slope of a position-time graph represents velocity; the slope of a velocity-time graph represents acceleration.
+
+* Precalculus and functions
+- Linear functions: constant rate of change
+- Quadratic functions: parabolic graphs
+- Direct and inverse proportionality
+- Scaling and interpreting functions
+
+Examples (assuming initial position is zero):
+- Constant velocity: \(x=vt\)
+- Constant acceleration from rest: \(x=\frac{1}{2}at^2\)
+
+* Geometry and trigonometry
+- Length, area, and volume
+- Right triangles and the Pythagorean theorem
+- Sine, cosine, and tangent
+- Horizontal and vertical components
+
+Physics applications: vectors, projectile motion, inclined planes, and forces.
+
+* Mathematical modeling and Fermi estimation
+Mathematical modeling means translating a physical situation into variables, equations, and reasonable assumptions.
+
+Fermi estimation means approximating an unknown quantity using familiar reference points and logical reasoning.
+
+** Method
+1. Identify the missing quantity.
+2. Find a familiar reference point.
+3. Eliminate unreasonable values.
+4. State a reasonable assumption.
+5. Calculate and check whether the result is plausible.
+
+** Everyday examples
+| Situation | Mathematical model |
+|-----------+--------------------|
+| Car crash | Deceleration |
+| Dropping a phone | Free fall |
+| Filling a tank | Volume and flow rate |
+| Throwing a ball | Projectile motion |
+| Gumballs in a jar | Volume and packing |
+| Walking to school | Distance, speed, and time |
+
+** Reference quantities
+| Quantity | Approximate value |
+|----------+-------------------|
+| Human height | 1.7 m |
+| Car length | 4-5 m |
+| Walking speed | 1-2 m/s |
+| Building floor height | 3 m |
+| Gravitational acceleration | 10 m/s^2 |
+| Human reaction time | 0.2-0.3 s |
+
+* Algebraic reasoning
+- Rearranging equations symbolically and isolating unknowns
+- Factoring expressions and solving quadratic equations
+- Simultaneous equations: substitution and elimination
+- Recognizing insufficient information and deriving relationships
+* Visual and spatial reasoning
+- Translate word problems into diagrams and coordinate systems.
+- Label starting and ending positions, directions and intermediate events.
+- Distinguish distance from displacement.
+- Represent the same situation using position, velocity and acceleration graphs.
+* Mathematical problem-solving strategies
+- Work backward from the unknown.
+- Break complicated problems into smaller stages.
+- Identify shared variables and implicit information.
+- Try simpler cases and alternative solution methods.
+- Check whether an answer is reasonable.
+* Rates of change
+- Average versus instantaneous rates
+- Constant versus changing rates
+- Slope of a curve and area under a graph
+- Relationships between quantities
+* Dimensional reasoning
+- Dimensional consistency and unit cancellation
+- Inferring possible relationships from dimensions
+- Recognizing invalid operations
+* Logical reasoning
+- Identify assumptions and distinguish facts from inferences.
+- Recognize cause and effect.
+- Predict outcomes before calculating.
+- Distinguish necessary from sufficient information.
+* Study roadmap [0/12]
+- [ ] Algebraic manipulation (3 hours)
+- [ ] Simultaneous equations (3 hours)
+- [ ] Quadratic equations (2 hours)
+- [ ] Coordinate geometry (2 hours)
+- [ ] Graph interpretation (3 hours)
+- [ ] Functions and proportionality (2 hours)
+- [ ] Visual reasoning (3 hours)
+- [ ] Mathematical modeling (4 hours)
+- [ ] Problem-solving strategies (3 hours)
+- [ ] Dimensional reasoning (1 hour)
+- [ ] Fermi estimation (2 hours)
+- [ ] Geometry and trigonometry (3 hours)
+
+Total: 31 hours of suggested review, not mastery time.
+* Study approach
+Take a break from formal physics problem sets. Focus on conceptual understanding, diagrams, everyday examples and simple mathematical exercises. Predict and explain relationships before calculating. Review familiar topics briefly and spend more time on unfamiliar reasoning skills.
+* Readiness checklist [0/7]
+- [ ] Rearrange equations without numerical values.
+- [ ] Eliminate an unknown using two equations.
+- [ ] Translate a word problem into a diagram.
+- [ ] Interpret graph slopes and areas in context.
+- [ ] Break a complicated situation into smaller stages.
+- [ ] Explain why an equation applies.
+- [ ] Estimate whether an answer is reasonable.
+
+Return to physics when these skills feel sufficiently familiar; perfect mastery is not required.
+* Supplementary reading
+- How to Solve It — George Pólya (problem-solving strategies)
+- Thinking Physics — Lewis Carroll Epstein (conceptual intuition; optional)
+- OpenStax Algebra and Trigonometry (selected mathematical topics)

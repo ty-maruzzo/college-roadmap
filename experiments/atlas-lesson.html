@@ -1,0 +1,96 @@
+<div id="atlas-lesson">
+  <style>
+    #atlas-lesson {--paper:light-dark(#fcfcfa,#181b1d);--ink:light-dark(#172329,#f1f4f5);--dim:light-dark(#52616a,#b3bfc2);--rule:light-dark(#d6dcda,#40484b);--accent:light-dark(#06705b,#70dbb9);--bed:light-dark(#eff3f0,#242b2d);background:var(--paper);color:var(--ink);font:14px/1.45 system-ui,sans-serif;border:1px solid var(--rule);border-radius:16px;padding:clamp(12px,3vw,24px);container-type:inline-size}
+    #atlas-lesson * {box-sizing:border-box}
+    #atlas-lesson .crumb {color:var(--dim);font-size:12px;display:flex;align-items:center;flex-wrap:wrap;gap:10px;padding-right:56px}
+    #atlas-lesson .name {font:bold 23px Georgia,serif;color:var(--ink)}
+    #atlas-lesson h2 {font-size:clamp(18px,4cqw,24px);font-weight:600;letter-spacing:-.03em;line-height:1.2;margin:12px 0 4px}
+    #atlas-lesson .meta {color:var(--dim);font-size:13px}
+    #atlas-lesson .lab {background:var(--bed);padding:14px;border-radius:12px;margin:18px 0}
+    #atlas-lesson .track {position:relative;margin:0 22px 36px;height:58px;border-bottom:2px solid var(--dim)}
+    #atlas-lesson .route {width:50%;position:absolute;bottom:-2px;height:4px;background:var(--accent)}
+    #atlas-lesson .robot {position:absolute;bottom:0;left:50%;transform:translateX(-50%);color:var(--accent)}
+    #atlas-lesson .tick {position:absolute;top:100%;transform:translateX(-50%);padding-top:9px;font-size:12px;white-space:nowrap;color:var(--dim)}
+    #atlas-lesson .tick:before {content:"";width:1px;height:6px;background:var(--dim);position:absolute;top:2px;left:50%}
+    #atlas-lesson .params {display:grid;grid-template-columns:1fr 1fr;gap:22px}
+    #atlas-lesson label {display:block;min-width:0}
+    #atlas-lesson output {float:right;font-weight:600;color:var(--accent);font-variant-numeric:tabular-nums}
+    #atlas-lesson input {width:100%;height:29px;accent-color:var(--accent);display:block;margin:3px 0}
+    #atlas-lesson .row {display:grid;grid-template-columns:125px 1fr auto;gap:12px;align-items:center;border-top:1px solid var(--rule);padding:14px 0}
+    #atlas-lesson .row b {font-weight:600;color:var(--accent)}
+    #atlas-lesson .row strong {font-weight:550}
+    #atlas-lesson code {background:var(--bed);color:var(--ink);font:13px/1.55 ui-monospace,monospace;padding:6px 9px;border-radius:6px;white-space:normal;overflow-wrap:anywhere}
+    #atlas-lesson .result {font-size:16px;font-weight:600;display:flex;justify-content:space-between;gap:12px;align-items:center}
+    #atlas-lesson .result span {font-variant-numeric:tabular-nums;color:var(--accent);font-size:23px}
+    @container (max-width:535px) {
+      #atlas-lesson .row {grid-template-columns:1fr;gap:4px}
+      #atlas-lesson code {justify-self:start}
+      #atlas-lesson .params {gap:12px}
+      #atlas-lesson label {font-size:13px}
+    }
+  </style>
+  <div class="crumb"><span class="name">Atlas</span> / Category 1 / Engineering Foundations</div>
+  <h2>How far will the robot travel?</h2>
+  <div class="meta">C1-06 · Functions and proportionality · Proposed exercise</div>
+  <div class="lab">
+    <div class="result" aria-live="polite">Distance traveled <span id="al-distance">6 m</span></div>
+    <div class="track" aria-hidden="true">
+      <div class="route"></div>
+      <span class="tick" style="left:0%">0 m</span>
+      <span class="tick" style="left:25%">3 m</span>
+      <span class="tick" style="left:50%">6 m</span>
+      <span class="tick" style="left:75%">9 m</span>
+      <span class="tick" style="left:100%">12 m</span>
+      <svg class="robot" width="46" height="43" viewBox="0 0 46 43">
+        <path d="M15 16V5" stroke="currentColor" stroke-width="2"/>
+        <circle cx="15" cy="5" r="3" fill="currentColor"/>
+        <rect x="2" y="17" width="42" height="18" rx="5" fill="currentColor"/>
+        <rect x="21" y="10" width="17" height="13" rx="4" fill="currentColor"/>
+        <circle cx="33" cy="16" r="2.6" fill="var(--paper)"/>
+        <path d="M7 24H16M7 28H16" stroke="var(--paper)" stroke-width="1.5"/>
+        <g fill="var(--ink)" stroke="var(--bed)" stroke-width="2"><circle cx="12" cy="35" r="7"/><circle cx="34" cy="35" r="7"/></g>
+      </svg>
+    </div>
+    <div class="params">
+      <label>Speed <output id="al-v" for="al-speed">2 m/s</output><input id="al-speed" type="range" min="0" max="3" step="0.5" value="2"></label>
+      <label>Time <output id="al-t" for="al-time">3 s</output><input id="al-time" type="range" min="0" max="4" step="0.5" value="3"></label>
+    </div>
+  </div>
+  <div class="row"><b>Mathematics</b><strong>Direct proportionality</strong><code id="al-math">2 × 3 = 6</code></div>
+  <div class="row"><b>Physics</b><strong>Constant speed</strong><code id="al-physics">2 m/s × 3 s = 6 m</code></div>
+  <div class="row"><b>Programming</b><strong>Python variables</strong><code><span id="al-vars">speed, time = 2, 3</span><br>distance = speed * time<br>print(distance) <span id="al-print"># 6</span></code></div>
+  <script>
+    (() => {
+      const host = document.getElementById('atlas-lesson');
+      const get = selector => host.querySelector(selector);
+      const v = get('#al-speed'), t = get('#al-time');
+      function render() {
+        const speed = Number(v.value), time = Number(t.value), d = speed * time;
+        get('.robot').style.left = get('.route').style.width = (100 * d / 12) + '%';
+        get('#al-distance').textContent = d + ' m';
+        get('#al-v').textContent = speed + ' m/s';
+        get('#al-t').textContent = time + ' s';
+        get('#al-math').textContent = speed + ' × ' + time + ' = ' + d;
+        get('#al-physics').textContent = speed + ' m/s × ' + time + ' s = ' + d + ' m';
+        get('#al-vars').textContent = 'speed, time = ' + speed + ', ' + time;
+        get('#al-print').textContent = '# ' + (Number.isInteger(d) && (!Number.isInteger(speed) || !Number.isInteger(time)) ? d.toFixed(1) : d);
+      }
+      function restore(snapshot) {
+        const state = snapshot?.modelContent;
+        if (Number.isFinite(state?.speed) && Number.isFinite(state?.time)) {
+          v.value = state.speed;
+          t.value = state.time;
+        }
+        render();
+      }
+      for (const input of [v,t]) {
+        input.addEventListener('input', render);
+        input.addEventListener('change', () => {
+          window.openai?.setWidgetState?.({modelContent:{speed:Number(v.value),time:Number(t.value)},privateContent:null})?.catch(() => {});
+        });
+      }
+      window.addEventListener('openai:set_globals', e => restore(e.detail?.globals?.widgetState));
+      restore(window.openai?.widgetState);
+    })();
+  </script>
+</div>

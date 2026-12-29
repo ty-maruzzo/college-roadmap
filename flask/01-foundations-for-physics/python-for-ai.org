@@ -1,0 +1,191 @@
+#+TITLE: Python for AI Engineering
+#+FILETAGS: :atlas:python:
+#+STARTUP: overview
+
+* Advanced Python fundamentals
+- Coursera [[https://www.coursera.org/learn/microsoft-advanced-python-development-techniques][Microsoft · Advanced Python Development Techniques]]
+- [ ] P01 Python objects, references and mutability
+  - [[https://docs.python.org/3/reference/datamodel.html#objects-values-and-types][Object identity and equality]]
+  - [[https://docs.python.org/3/library/copy.html][Shallow and deep copies]]
+- [ ] P02 Advanced comprehensions and unpacking
+  - [[https://docs.python.org/3/tutorial/datastructures.html#list-comprehensions][List and dictionary comprehensions]]
+  - [[https://docs.python.org/3/tutorial/controlflow.html#unpacking-argument-lists][Iterable and mapping unpacking]]
+- [ ] P03 Advanced functions, scope and closures
+  - [[https://docs.python.org/3/tutorial/controlflow.html#more-on-defining-functions][Function parameters and return values]]
+  - [[https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces][Nested scopes and closures]]
+- [ ] P04 Iterators, generators and lazy evaluation
+  - [[https://docs.python.org/3/tutorial/classes.html#iterators][Iterator protocol]]
+  - [[https://docs.python.org/3/tutorial/classes.html#generators][Generators and yield]]
+- [ ] P05 Decorators and context managers
+  - [[https://docs.python.org/3/library/functools.html#functools.wraps][Decorator wrappers]]
+  - [[https://docs.python.org/3/library/contextlib.html][Managed resources]]
+
+* Object-oriented Python
+- Coursera [[https://www.coursera.org/learn/python-classes-inheritance][University of Michigan · Python Classes and Inheritance]]
+- [ ] P06 Classes and object composition
+  - [[https://docs.python.org/3/tutorial/classes.html#class-and-instance-variables][Class and instance attributes]]
+  - [[https://docs.python.org/3/faq/programming.html#what-is-delegation][Composition and delegation]]
+- [ ] P07 Inheritance and polymorphism
+  - [[https://docs.python.org/3/tutorial/classes.html#inheritance][Method overriding]]
+  - [[https://docs.python.org/3/tutorial/classes.html#multiple-inheritance][Method resolution order]]
+- [ ] P08 Abstract classes and interfaces
+  - [[https://docs.python.org/3/library/abc.html][Abstract base classes]]
+  - [[https://docs.python.org/3/library/typing.html#typing.Protocol][Structural interfaces]]
+- [ ] P09 Dataclasses and configuration objects
+  - [[https://docs.python.org/3/library/dataclasses.html#dataclasses.dataclass][Generated initializers]]
+  - [[https://docs.python.org/3/library/dataclasses.html#dataclasses.field][Field defaults and factories]]
+- [ ] P10 Dunder methods and callable objects
+  - [[https://docs.python.org/3/reference/datamodel.html#emulating-container-types][Sequence protocols]]
+  - [[https://docs.python.org/3/reference/datamodel.html#emulating-callable-objects][Callable instances]]
+
+* NumPy and numerical computing
+- Coursera [[https://www.coursera.org/learn/python-data-science-numpy-lo094001][Logical Operations · Python Data Science: NumPy]]
+- [ ] P11 Multidimensional arrays
+  - [[https://numpy.org/doc/stable/user/basics.creation.html][Array construction]]
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.ndarray.shape.html][Axes and shape]]
+- [ ] P12 Array indexing, slicing and masking
+  - [[https://numpy.org/doc/stable/user/basics.indexing.html][Basic and advanced indexing]]
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.ma.masked_where.html][Boolean masks]]
+- [ ] P13 Broadcasting
+  - [[https://numpy.org/doc/stable/user/basics.broadcasting.html][Shape compatibility]]
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.broadcast_to.html][Explicit broadcasting]]
+- [ ] P14 Vectorization
+  - [[https://numpy.org/doc/stable/user/basics.ufuncs.html][Universal functions]]
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.ufunc.reduce.html][Axis reductions]]
+- [ ] P15 Matrix operations
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.matmul.html][Matrix products]]
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.transpose.html][Transposition]]
+- [ ] P16 Reshaping, stacking and concatenation
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.reshape.html][Reshaping axes]]
+  - [[https://numpy.org/doc/stable/reference/routines.array-manipulation.html][Stacking versus concatenation]]
+- [ ] P17 Numerical precision and data types
+  - [[https://numpy.org/doc/stable/user/basics.types.html][Numeric data types]]
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.finfo.html][Floating-point limits]]
+- [ ] P18 Array memory layout, views and copies
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.ndarray.strides.html][Strides and memory layout]]
+  - [[https://numpy.org/doc/stable/user/basics.copies.html][Views and copies]]
+
+* Data manipulation and preprocessing
+- Coursera [[https://www.coursera.org/learn/data-analysis-with-python][IBM · Data Analysis with Python]]
+- [ ] P19 Pandas Series and DataFrames
+  - [[https://pandas.pydata.org/docs/user_guide/dsintro.html][Series and column types]]
+  - [[https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.html][DataFrame construction]]
+- [ ] P20 Data selection and filtering
+  - [[https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.loc.html][Label-based indexing]]
+  - [[https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.iloc.html][Position-based indexing]]
+- [ ] P21 Missing values and data cleaning
+  - [[https://pandas.pydata.org/docs/user_guide/missing_data.html][Missing-value markers]]
+  - [[https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.drop_duplicates.html][Duplicate rows]]
+- [ ] P22 Grouping and aggregation
+  - [[https://pandas.pydata.org/docs/user_guide/groupby.html][Grouping keys]]
+  - [[https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.agg.html][Aggregation functions]]
+- [ ] P23 Merging and joining datasets
+  - [[https://pandas.pydata.org/docs/reference/api/pandas.merge.html][Merge keys and cardinality]]
+  - [[https://pandas.pydata.org/docs/user_guide/merging.html][Index joins and concatenation]]
+- [ ] P24 Data transformation and normalization
+  - [[https://pandas.pydata.org/docs/reference/api/pandas.DataFrame.transform.html][Column transformations]]
+  - [[https://scikit-learn.org/stable/modules/preprocessing.html][Feature scaling and normalization]]
+- [ ] P25 Large dataset processing and chunking
+  - [[https://pandas.pydata.org/docs/reference/api/pandas.read_csv.html][Chunked CSV input]]
+  - [[https://pandas.pydata.org/docs/user_guide/scale.html][Memory-efficient processing]]
+
+* Data visualization and experimentation
+- Coursera [[https://www.coursera.org/learn/python-for-data-visualization][IBM · Data Visualization with Python]]
+- [ ] P26 Matplotlib fundamentals
+  - [[https://matplotlib.org/stable/users/explain/quick_start.html][Figures and axes]]
+  - [[https://matplotlib.org/stable/users/explain/axes/legend_guide.html][Labels and legends]]
+- [ ] P27 Statistical visualization with Seaborn
+  - [[https://seaborn.pydata.org/tutorial/distributions.html][Distribution plots]]
+  - [[https://seaborn.pydata.org/tutorial/categorical.html][Categorical comparisons]]
+- [ ] P28 Multidimensional data visualization
+  - [[https://seaborn.pydata.org/generated/seaborn.heatmap.html][Heatmaps]]
+  - [[https://seaborn.pydata.org/tutorial/axis_grids.html][Small multiples]]
+- [ ] P29 Jupyter notebooks and interactive experimentation
+  - [[https://jupyter-notebook.readthedocs.io/en/stable/notebook.html][Notebook cells and kernels]]
+  - [[https://ipywidgets.readthedocs.io/en/stable/examples/Using%20Interact.html][Interactive controls]]
+- [ ] P30 Reproducible experiments and random seeds
+  - [[https://numpy.org/doc/stable/reference/random/generator.html][NumPy random generators]]
+  - [[https://docs.pytorch.org/docs/stable/notes/randomness.html][PyTorch reproducibility]]
+
+* PyTorch and tensor programming
+- Coursera [[https://www.coursera.org/learn/pytorch-fundamentals][DeepLearning.AI · PyTorch: Fundamentals]]
+- [ ] P31 Tensor creation and manipulation
+  - [[https://docs.pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html][Tensor construction]]
+  - [[https://docs.pytorch.org/docs/stable/tensor_attributes.html][Tensor types and devices]]
+- [ ] P32 Tensor dimensions and broadcasting
+  - [[https://docs.pytorch.org/docs/stable/generated/torch.Tensor.size.html][Dimension sizes]]
+  - [[https://docs.pytorch.org/docs/stable/notes/broadcasting.html][Tensor broadcasting]]
+- [ ] P33 Tensor indexing and reshaping
+  - [[https://docs.pytorch.org/docs/stable/generated/torch.index_select.html][Index selection]]
+  - [[https://docs.pytorch.org/docs/stable/generated/torch.reshape.html][Reshape and views]]
+- [ ] P34 Automatic differentiation with Autograd
+  - [[https://docs.pytorch.org/tutorials/beginner/basics/autogradqs_tutorial.html][Computation graphs]]
+  - [[https://docs.pytorch.org/docs/stable/generated/torch.Tensor.backward.html][Gradient accumulation]]
+- [ ] P35 CPU, GPU and Apple Silicon MPS execution
+  - [[https://docs.pytorch.org/docs/stable/generated/torch.Tensor.to.html][CPU and CUDA device placement]]
+  - [[https://docs.pytorch.org/docs/stable/notes/mps.html][Apple Silicon MPS backend]]
+- [ ] P36 Datasets and DataLoaders
+  - [[https://docs.pytorch.org/tutorials/beginner/basics/data_tutorial.html][Dataset interfaces]]
+  - [[https://docs.pytorch.org/docs/stable/data.html][Batching and sampling]]
+- [ ] P37 Model serialization and checkpoints
+  - [[https://docs.pytorch.org/tutorials/beginner/basics/saveloadrun_tutorial.html][State dictionaries]]
+  - [[https://docs.pytorch.org/tutorials/beginner/saving_loading_models.html][Training checkpoints]]
+
+* AI application engineering
+- Coursera [[https://www.coursera.org/learn/codesignal-fastapi-essentials-for-python-developers][CodeSignal · FastAPI Essentials for Python Developers]]
+- Coursera [[https://www.coursera.org/learn/python-mlops-duke][Duke University · Python Essentials for MLOps]]
+- [ ] P38 REST APIs and HTTP requests
+  - [[https://www.python-httpx.org/quickstart/][Requests and responses]]
+  - [[https://www.python-httpx.org/advanced/timeouts/][Timeouts]]
+- [ ] P39 JSON and structured data processing
+  - [[https://docs.python.org/3/library/json.html][JSON encoding and decoding]]
+  - [[https://fastapi.tiangolo.com/tutorial/body-nested-models/][Nested request bodies]]
+- [ ] P40 Data validation with Pydantic
+  - [[https://docs.pydantic.dev/latest/concepts/models/][Pydantic models]]
+  - [[https://docs.pydantic.dev/latest/concepts/validators/][Field and model validators]]
+- [ ] P41 Asynchronous Python and concurrency
+  - [[https://docs.python.org/3/library/asyncio-task.html][Coroutines and tasks]]
+  - [[https://docs.python.org/3/library/asyncio-sync.html#asyncio.Semaphore][Concurrency limits]]
+- [ ] P42 Streaming data and model responses
+  - [[https://www.python-httpx.org/async/][Asynchronous response streams]]
+  - [[https://fastapi.tiangolo.com/advanced/custom-response/][Streaming responses]]
+- [ ] P43 Model inference pipelines
+  - [[https://docs.pytorch.org/docs/stable/generated/torch.nn.Module.html#torch.nn.Module.eval][Evaluation mode]]
+  - [[https://docs.pytorch.org/docs/stable/generated/torch.autograd.grad_mode.inference_mode.html][Inference mode]]
+- [ ] P44 Building inference APIs with FastAPI
+  - [[https://fastapi.tiangolo.com/tutorial/body/][Request bodies]]
+  - [[https://fastapi.tiangolo.com/tutorial/response-model/][Response schemas]]
+
+* Production-quality Python
+- Coursera [[https://www.coursera.org/learn/build-testable-python-packages-for-ai][Coursera · Build Testable Python Packages for AI]]
+- Coursera [[https://www.coursera.org/learn/packt-python-testing-with-pytest-reliable-maintainable-code][Packt · Python Testing with pytest: Reliable, Maintainable Code]]
+- [ ] P45 Type hints and static type checking
+  - [[https://docs.python.org/3/library/typing.html][Static type annotations]]
+  - [[https://mypy.readthedocs.io/en/stable/getting_started.html][Type checking with mypy]]
+- [ ] P46 Virtual environments and dependency management
+  - [[https://docs.python.org/3/library/venv.html][Virtual environments]]
+  - [[https://packaging.python.org/en/latest/specifications/dependency-specifiers/][Dependency specifications]]
+- [ ] P47 Modular project architecture
+  - [[https://docs.python.org/3/tutorial/modules.html][Modules and imports]]
+  - [[https://packaging.python.org/en/latest/tutorials/packaging-projects/][Python package structure]]
+- [ ] P48 Logging and exception handling
+  - [[https://docs.python.org/3/howto/logging.html][Loggers and handlers]]
+  - [[https://docs.python.org/3/tutorial/errors.html][Exceptions and tracebacks]]
+- [ ] P49 Automated testing with pytest
+  - [[https://docs.pytest.org/en/stable/how-to/fixtures.html][Fixtures]]
+  - [[https://docs.pytest.org/en/stable/how-to/parametrize.html][Parametrized tests]]
+- [ ] P50 Performance and memory profiling
+  - [[https://docs.python.org/3/library/profile.html][CPU profiling]]
+  - [[https://docs.python.org/3/library/tracemalloc.html][Memory allocation tracing]]
+
+* Algorithms in Python
+- Course [[https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/][MIT OpenCourseWare · Introduction to Algorithms]]
+- [ ] P51 Data structures, algorithms and complexity
+  - [[https://docs.python.org/3/tutorial/datastructures.html][Python lists, stacks, queues, sets and dictionaries]]
+  - [[https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/pages/lecture-notes/][Sorting, searching and asymptotic complexity]]
+
+* Version control
+- Course [[https://www.coursera.org/learn/introduction-git-github][Google · Git and GitHub: Track Changes and Collaborate on Code]]
+- [ ] P52 Git and version control
+  - [[https://git-scm.com/book/en/v2/Git-Basics-Recording-Changes-to-the-Repository][Tracking, staging and committing changes]]
+  - [[https://git-scm.com/book/en/v2/Git-Branching-Basic-Branching-and-Merging][Branches, merges and conflict resolution]]

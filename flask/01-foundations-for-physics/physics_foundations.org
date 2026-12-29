@@ -1,0 +1,79 @@
+#+TITLE: Mathematical Foundations for Physics
+#+STARTUP: overview
+#+FILETAGS: :physics:mathematics:
+
+* Goal
+Develop mathematical and physical intuition alongside Giancoli's physics problems. Learn to interpret graphs, recognize relationships, and translate everyday situations into mathematical models.
+
+* Analytic geometry (coordinate geometry)
+- Cartesian coordinates and axes
+- Slope: rise divided by run
+- Intercepts and distance between points
+- Straight lines and curves
+- Relationship between equations and graphs
+
+Physics application: the slope of a position-time graph represents velocity; the slope of a velocity-time graph represents acceleration.
+
+* Precalculus and functions
+- Linear functions: constant rate of change
+- Quadratic functions: parabolic graphs
+- Direct and inverse proportionality
+- Scaling and interpreting functions
+
+Examples (assuming initial position is zero):
+- Constant velocity: \(x=vt\)
+- Constant acceleration from rest: \(x=\frac{1}{2}at^2\)
+
+* Geometry and trigonometry
+- Length, area, and volume
+- Right triangles and the Pythagorean theorem
+- Sine, cosine, and tangent
+- Horizontal and vertical components
+
+Physics applications: vectors, projectile motion, inclined planes, and forces.
+
+* Mathematical modeling and Fermi estimation
+Mathematical modeling means translating a physical situation into variables, equations, and reasonable assumptions.
+
+Fermi estimation means approximating an unknown quantity using familiar reference points and logical reasoning.
+
+** Method
+1. Identify the missing quantity.
+2. Find a familiar reference point.
+3. Eliminate unreasonable values.
+4. State a reasonable assumption.
+5. Calculate and check whether the result is plausible.
+
+** Everyday examples
+| Situation | Mathematical model |
+|-----------+--------------------|
+| Car crash | Deceleration |
+| Dropping a phone | Free fall |
+| Filling a tank | Volume and flow rate |
+| Throwing a ball | Projectile motion |
+| Gumballs in a jar | Volume and packing |
+| Walking to school | Distance, speed, and time |
+
+** Reference quantities
+| Quantity | Approximate value |
+|----------+-------------------|
+| Human height | 1.7 m |
+| Car length | 4-5 m |
+| Walking speed | 1-2 m/s |
+| Building floor height | 3 m |
+| Gravitational acceleration | 10 m/s^2 |
+| Human reaction time | 0.2-0.3 s |
+
+* Study roadmap [0/7]
+- [ ] Coordinate geometry (2 hours)
+- [ ] Graph interpretation and slope (2 hours)
+- [ ] Linear and quadratic functions (2 hours)
+- [ ] Proportionality and scaling (1 hour)
+- [ ] Basic geometry (2 hours)
+- [ ] Trigonometry (3 hours)
+- [ ] Fermi estimation (1 hour)
+
+Total: 13 hours of suggested review, not mastery time.
+
+* Study approach
+Continue studying physics while reviewing these topics. For each topic, solve a small set of problems and explain how the mathematics relates to a physical situation. Avoid completing an entire mathematics course before returning to physics.

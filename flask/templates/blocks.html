@@ -1,0 +1,16 @@
+{% for kind, rows in blocks %}
+  {% if kind == 'table' %}
+    <table>
+      <thead><tr>{% for cell in rows[0] %}<th>{{ cell }}</th>{% endfor %}</tr></thead>
+      <tbody>
+        {% for row in rows[1:] %}<tr>{% for cell in row %}<td>{{ cell }}</td>{% endfor %}</tr>{% endfor %}
+      </tbody>
+    </table>
+  {% elif kind in ('ul', 'ol') %}
+    <{{ kind }}>{% for row in rows %}<li>{{ row }}</li>{% endfor %}</{{ kind }}>
+  {% elif kind == 'heading' %}
+    {% for row in rows %}<h3>{{ row }}</h3>{% endfor %}
+  {% else %}
+    {% for row in rows %}<p>{{ row }}</p>{% endfor %}
+  {% endif %}
+{% endfor %}

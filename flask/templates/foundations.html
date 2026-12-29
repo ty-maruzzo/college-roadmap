@@ -1,0 +1,31 @@
+<section class="notes">
+  <h2>Study approach</h2>
+  {% with blocks = sections.get('Study approach', []) %}{% include 'blocks.html' %}{% endwith %}
+  {% if readiness %}
+    <h2 id="readiness">Readiness checklist · {{ readiness.values()|sum }}/{{ readiness|length }}</h2>
+    <form class="skills" method="post" action="/topic/{{ selected or 1 }}">
+      <input type="hidden" name="action" value="readiness">
+      {% for skill, marked in readiness.items() %}
+        <label><input type="checkbox" name="skill" value="{{ skill }}"{% if marked %} checked{% endif %}> {{ skill }}</label>
+      {% endfor %}
+      <button>Save readiness</button>
+    </form>
+    {% with blocks = sections['Readiness checklist']|rejectattr('0', 'equalto', 'checks') %}{% include 'blocks.html' %}{% endwith %}
+  {% endif %}
+  <h2>Supplementary reading</h2>
+  {% with blocks = sections.get('Supplementary reading', []) %}{% include 'blocks.html' %}{% endwith %}
+  <h2>Source notes</h2>
+  {% for title, blocks in sections.items() if title not in ('Goal', 'Study roadmap', 'Study approach', 'Readiness checklist', 'Supplementary reading') %}
+    <details>
+      <summary>{{ title }}</summary>
+      {% include 'blocks.html' %}
+    </details>
+  {% endfor %}
+  <p><a href="/physics-expanded.org">Download physics-expanded.org</a> · <a href="/physics-foundations.org">Original seven-topic plan</a></p>
+  {% if previous %}
+    <details>
+      <summary>Progress from earlier plans</summary>
+      <ul>{% for title, state in previous.items() %}<li>{{ title }} · {{ state }}</li>{% endfor %}</ul>
+    </details>
+  {% endif %}
+</section>

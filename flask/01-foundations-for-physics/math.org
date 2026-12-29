@@ -1,0 +1,205 @@
+#+TITLE: Mathematics
+#+STARTUP: overview
+#+FILETAGS: :atlas:math:
+
+* Algebra and modeling
+- Course [[https://www.coursera.org/learn/algebra-i][Coursera · Algebra: Elementary to Advanced - Equations & Inequalities]]
+- [ ] M01 Algebraic manipulation
+  - [[https://openstax.org/books/college-algebra-2e/pages/2-2-linear-equations-in-one-variable][Rearranging linear equations]]
+- [ ] M02 Simultaneous equations
+  - [[https://openstax.org/books/college-algebra-2e/pages/7-1-systems-of-linear-equations-two-variables][Substitution and elimination]]
+- [ ] M03 Quadratic equations
+  - [[https://openstax.org/books/college-algebra-2e/pages/2-5-quadratic-equations][Roots and discriminants]]
+- [ ] M04 Coordinate geometry
+  - [[https://openstax.org/books/college-algebra-2e/pages/2-1-the-rectangular-coordinate-systems-and-graphs][Cartesian coordinates and distance]]
+  - [[https://openstax.org/books/precalculus-2e/pages/2-1-linear-functions][Slope and equations of lines]]
+- [ ] M05 Graph interpretation
+  - [[https://openstax.org/books/college-algebra-2e/pages/3-3-rates-of-change-and-behavior-of-graphs][Slopes and rates of change]]
+- [ ] M06 Functions and proportionality
+  - [[https://openstax.org/books/college-algebra-2e/pages/5-8-modeling-using-variation][Direct and inverse variation]]
+- [ ] M07 Problem-solving strategies
+  - [[https://openstax.org/books/college-algebra-2e/pages/2-3-models-and-applications][Translating problems into equations]]
+- [ ] M08 Geometry and trigonometry
+  - [[https://openstax.org/books/precalculus-2e/pages/5-4-right-triangle-trigonometry][Right triangles and components]]
+- [ ] M09 Exponents and logarithms
+  - [[https://openstax.org/books/college-algebra-2e/pages/6-5-logarithmic-properties][Logarithmic identities]]
+  - [[https://openstax.org/books/precalculus-2e/pages/4-1-exponential-functions][Exponential functions and growth]]
+  - [[https://openstax.org/books/precalculus-2e/pages/4-3-logarithmic-functions][Logarithmic functions as inverses of exponential functions]]
+- [ ] M10 Complex numbers
+  - [[https://openstax.org/books/college-algebra-2e/pages/2-4-complex-numbers][Arithmetic and the complex plane]]
+- [ ] M11 Euler's formula
+  - [[https://betterexplained.com/articles/intuitive-understanding-of-eulers-formula/][Complex exponentials]]
+
+* Calculus
+- Course [[https://www.coursera.org/learn/introduction-to-calculus][Coursera · Introduction to Calculus]]
+- [ ] M12 Sequences and series
+  - [[https://openstax.org/books/calculus-volume-2/pages/5-2-infinite-series][Series and convergence]]
+  - [[https://openstax.org/books/precalculus-2e/pages/11-4-series-and-their-notations][Summation notation and finite sums]]
+- [ ] M13 Limits and continuity
+  - [[https://openstax.org/books/calculus-volume-1/pages/2-4-continuity][Continuity conditions]]
+- [ ] M14 Differentiation
+  - [[https://openstax.org/books/calculus-volume-1/pages/3-2-the-derivative-as-a-function][The derivative as a function]]
+- [ ] M15 Chain rule
+  - [[https://openstax.org/books/calculus-volume-1/pages/3-6-the-chain-rule][Derivatives of compositions]]
+- [ ] M16 Partial derivatives
+  - [[https://openstax.org/books/calculus-volume-3/pages/4-3-partial-derivatives][Holding variables fixed]]
+- [ ] M17 Integration
+  - [[https://openstax.org/books/calculus-volume-1/pages/5-3-the-fundamental-theorem-of-calculus][Fundamental theorem of calculus]]
+- [ ] M18 Multiple integrals
+  - [[https://openstax.org/books/calculus-volume-3/pages/5-1-double-integrals-over-rectangular-regions][Double integrals on rectangles]]
+- [ ] M19 Taylor and Maclaurin series
+  - [[https://openstax.org/books/calculus-volume-2/pages/6-3-taylor-and-maclaurin-series][Local polynomial expansions]]
+- [ ] M20 Multivariable calculus
+  - [[https://openstax.org/books/calculus-volume-3/pages/4-1-functions-of-several-variables][Functions of several variables]]
+
+* Linear algebra
+- Course [[https://www.coursera.org/learn/machine-learning-linear-algebra][Coursera · Linear Algebra for Machine Learning and Data Science]]
+- [ ] M21 Vectors and vector spaces
+  - [[https://www.3blue1brown.com/lessons/vectors][Span and bases]]
+- [ ] M22 Dot and cross products
+  - [[https://www.3blue1brown.com/lessons/dot-products][Dot products and projections]]
+- [ ] M23 Matrices and matrix operations
+  - [[https://www.3blue1brown.com/lessons/matrix-multiplication][Matrix multiplication]]
+- [ ] M24 Linear transformations
+  - [[https://www.3blue1brown.com/lessons/linear-transformations][Images of basis vectors]]
+- [ ] M25 Determinants
+  - [[https://www.3blue1brown.com/lessons/determinant][Signed volume scaling]]
+- [ ] M26 Matrix inverses
+  - [[https://www.3blue1brown.com/lessons/inverse-matrices][Solving inverse problems]]
+- [ ] M27 Rank and linear independence
+  - [[https://www.3blue1brown.com/lessons/inverse-matrices][Column space and null space]]
+- [ ] M28 Eigenvalues and eigenvectors
+  - [[https://www.3blue1brown.com/lessons/eigenvalues][Invariant directions]]
+- [ ] M29 Orthogonality and projections
+  - [[https://www.3blue1brown.com/lessons/dot-products][Orthogonal projections]]
+- [ ] M30 Matrix decomposition
+  - [[https://docs.scipy.org/doc/scipy/reference/generated/scipy.linalg.lu.html][LU factorization]]
+- [ ] M31 Singular value decomposition
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.linalg.svd.html][Singular vectors and values]]
+- [ ] M32 Tensors
+  - [[https://docs.pytorch.org/tutorials/beginner/basics/tensorqs_tutorial.html][Axes and tensor operations]]
+
+* Vector calculus
+- Course [[https://www.coursera.org/learn/multivariate-calculus-machine-learning][Coursera · Mathematics for Machine Learning: Multivariate Calculus]]
+- [ ] M33 Gradients
+  - [[https://openstax.org/books/calculus-volume-3/pages/4-6-directional-derivatives-and-the-gradient][Directional derivatives]]
+- [ ] M34 Jacobian matrices
+  - [[https://openstax.org/books/calculus-volume-3/pages/5-7-change-of-variables-in-multiple-integrals][Jacobian and change of variables]]
+- [ ] M35 Hessian matrices
+  - [[https://openstax.org/books/calculus-volume-3/pages/4-7-maxima-minima-problems][Second derivative test]]
+- [ ] M36 Divergence and curl
+  - [[https://openstax.org/books/calculus-volume-3/pages/6-5-divergence-and-curl][Local sources and circulation]]
+
+* Differential equations and signals
+- Course [[https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/][MIT OpenCourseWare · Differential Equations]]
+- Course [[https://ocw.mit.edu/courses/6-003-signals-and-systems-fall-2011/][MIT OpenCourseWare · Signals and Systems]]
+- [ ] M37 Ordinary differential equations
+  - [[https://openstax.org/books/calculus-volume-2/pages/4-1-basics-of-differential-equations][Initial value problems]]
+- [ ] M38 Partial differential equations
+  - [[https://ocw.mit.edu/courses/18-303-linear-partial-differential-equations-fall-2006/][Heat and wave equations]]
+- [ ] M39 Systems of differential equations
+  - [[https://tutorial.math.lamar.edu/Classes/DE/SystemsDE.aspx][Coupled first-order systems]]
+- [ ] M40 Fourier series
+  - [[https://www.3blue1brown.com/lessons/fourier-series][Harmonic decomposition]]
+- [ ] M41 Fourier transforms
+  - [[https://www.3blue1brown.com/lessons/fourier-transforms][Time and frequency domains]]
+- [ ] M42 Laplace transforms
+  - [[https://ocw.mit.edu/courses/18-03sc-differential-equations-fall-2011/pages/unit-iii-fourier-series-and-laplace-transform/][Transform pairs]]
+- [ ] M43 Discrete Fourier transforms
+  - [[https://numpy.org/doc/stable/reference/routines.fft.html][Frequency bins and normalization]]
+- [ ] M44 Convolution
+  - [[https://www.3blue1brown.com/lessons/convolutions][Sliding weighted sums]]
+
+* Probability and statistics
+- Course [[https://www.coursera.org/learn/machine-learning-probability-and-statistics][Coursera · Probability & Statistics for Machine Learning & Data Science]]
+- [ ] M45 Probability fundamentals
+  - [[https://openstax.org/books/introductory-statistics-2e/pages/3-1-terminology][Sample spaces and events]]
+- [ ] M46 Conditional probability
+  - [[https://openstax.org/books/introductory-statistics-2e/pages/3-2-independent-and-mutually-exclusive-events][Independence and conditional events]]
+- [ ] M47 Bayes' theorem
+  - [[https://www.3blue1brown.com/lessons/bayes-theorem][Prior and posterior probabilities]]
+- [ ] M48 Random variables
+  - [[https://openstax.org/books/introductory-statistics-2e/pages/4-1-probability-distribution-function-pdf-for-a-discrete-random-variable][Discrete probability functions]]
+- [ ] M49 Probability distributions
+  - [[https://openstax.org/books/introductory-statistics-2e/pages/5-1-continuous-probability-functions][Density and probability]]
+- [ ] M50 Expectation and variance
+  - [[https://openstax.org/books/introductory-statistics-2e/pages/4-2-mean-or-expected-value-and-standard-deviation][Moments and spread]]
+- [ ] M51 Covariance and correlation
+  - [[https://openstax.org/books/introductory-statistics-2e/pages/12-3-the-regression-equation][Correlation in linear models]]
+- [ ] M52 Descriptive statistics
+  - [[https://openstax.org/books/introductory-statistics-2e/pages/2-7-measures-of-the-spread-of-the-data][Center and spread]]
+- [ ] M53 Central limit theorem
+  - [[https://openstax.org/books/introductory-statistics-2e/pages/7-1-the-central-limit-theorem-for-sample-means-averages][Sampling distribution of means]]
+- [ ] M54 Statistical inference
+  - [[https://openstax.org/books/introductory-statistics-2e/pages/9-1-null-and-alternative-hypotheses][Hypotheses and significance]]
+- [ ] M55 Maximum likelihood estimation
+  - [[https://www.statlect.com/fundamentals-of-statistics/maximum-likelihood][Likelihood functions]]
+
+* Information and optimization
+- Course [[https://www.coursera.org/learn/machine-learning-calculus][Coursera · Calculus for Machine Learning and Data Science]]
+- [ ] M56 Information entropy
+  - [[https://docs.scipy.org/doc/scipy/reference/generated/scipy.stats.entropy.html][Shannon entropy]]
+- [ ] M57 Cross-entropy
+  - [[https://docs.pytorch.org/docs/stable/generated/torch.nn.CrossEntropyLoss.html][Classification loss]]
+- [ ] M58 KL divergence
+  - [[https://docs.scipy.org/doc/scipy/reference/generated/scipy.special.rel_entr.html][Relative entropy]]
+- [ ] M59 Optimization fundamentals
+  - [[https://openstax.org/books/calculus-volume-1/pages/4-7-applied-optimization-problems][Local and global extrema]]
+- [ ] M60 Convexity
+  - [[https://web.stanford.edu/~boyd/cvxbook/][Convex sets and functions]]
+- [ ] M61 Gradient-based optimization
+  - [[https://www.3blue1brown.com/lessons/gradient-descent][Gradient descent]]
+- [ ] M62 Constrained optimization
+  - [[https://openstax.org/books/calculus-volume-3/pages/4-8-lagrange-multipliers][Lagrange multipliers]]
+
+* Numerical mathematics
+- Course [[https://ocw.mit.edu/courses/18-330-introduction-to-numerical-analysis-spring-2012/][MIT OpenCourseWare · Introduction to Numerical Analysis]]
+- [ ] M63 Numerical differentiation
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.gradient.html][Finite differences]]
+- [ ] M64 Numerical integration
+  - [[https://openstax.org/books/calculus-volume-2/pages/3-6-numerical-integration][Quadrature and error estimates]]
+- [ ] M65 Numerical stability and approximation
+  - [[https://numpy.org/doc/stable/reference/generated/numpy.linalg.cond.html][Condition numbers]]
+
+* Functions and graphs
+- Course [[https://www.coursera.org/learn/precalculus-relations-functions][Johns Hopkins University · Precalculus: Relations and Functions]]
+- [ ] M66 Domain, range and inverse functions
+  - [[https://openstax.org/books/precalculus-2e/pages/1-2-domain-and-range][Domain restrictions and range from a graph]]
+  - [[https://openstax.org/books/precalculus-2e/pages/1-7-inverse-functions][One-to-one functions and inverses]]
+- [ ] M67 Polynomial and rational functions
+  - [[https://openstax.org/books/precalculus-2e/pages/3-4-graphs-of-polynomial-functions][Zeros, multiplicity and end behavior]]
+  - [[https://openstax.org/books/precalculus-2e/pages/3-7-rational-functions][Holes and asymptotes]]
+- [ ] M68 Graph transformations
+  - [[https://openstax.org/books/precalculus-2e/pages/1-5-transformation-of-functions][Translations, reflections, stretches and compressions]]
+
+* Angles and coordinate geometry
+- Course [[https://www.coursera.org/learn/precalculus-periodic-functions][Johns Hopkins University · Precalculus: Periodic Functions]]
+- Course [[https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/][MIT OpenCourseWare · Multivariable Calculus]]
+- [ ] M69 Radians and the unit circle
+  - [[https://openstax.org/books/precalculus-2e/pages/5-1-angles][Degree and radian measures]]
+  - [[https://openstax.org/books/precalculus-2e/pages/5-2-unit-circle-sine-and-cosine-functions][Unit circle coordinates, sine and cosine]]
+- [ ] M70 Vector magnitude, direction and angles
+  - [[https://openstax.org/books/precalculus-2e/pages/8-8-vectors][Components, magnitude and direction]]
+  - [[https://openstax.org/books/calculus-volume-3/pages/2-3-the-dot-product][Angle between vectors using the dot product]]
+- [ ] M71 3D coordinate geometry
+  - [[https://openstax.org/books/calculus-volume-3/pages/2-2-vectors-in-three-dimensions][Points, distances and vectors in three dimensions]]
+  - [[https://openstax.org/books/calculus-volume-3/pages/2-5-equations-of-lines-and-planes-in-space][Lines and planes in space]]
+
+* Coordinate frames
+- Course [[https://www.coursera.org/learn/modernrobotics-course1][Northwestern University · Modern Robotics, Course 1: Foundations of Robot Motion]]
+- [ ] M72 Coordinate translations and rotations
+  - [[https://modernrobotics.northwestern.edu/nu-gm-book-resource/3-2-1-rotation-matrices-part-1-of-2/][Rotation matrices and frame orientation]]
+  - [[https://modernrobotics.northwestern.edu/nu-gm-book-resource/3-3-1-homogeneous-transformation-matrices/][Homogeneous transformations between coordinate frames]]
+
+* Polar coordinates and conics
+- Course [[https://ocw.mit.edu/courses/18-02sc-multivariable-calculus-fall-2010/][MIT OpenCourseWare · Multivariable Calculus]]
+- [ ] M73 Polar coordinates
+  - [[https://openstax.org/books/precalculus-2e/pages/8-3-polar-coordinates][Cartesian and polar conversion]]
+  - [[https://openstax.org/books/precalculus-2e/pages/8-4-polar-coordinates-graphs][Polar graphs]]
+- [ ] M74 Conic sections
+  - [[https://openstax.org/books/calculus-volume-2/pages/7-5-conic-sections][Circles, parabolas, ellipses and hyperbolas]]
+
+* Discrete mathematics
+- Course [[https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/][MIT OpenCourseWare · Mathematics for Computer Science]]
+- [ ] M75 Discrete mathematics and mathematical logic
+  - [[https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/pages/readings/][Propositions, quantifiers, proof, induction, sets, graphs and counting]]

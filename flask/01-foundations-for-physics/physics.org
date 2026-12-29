@@ -1,0 +1,156 @@
+#+TITLE: Physics
+#+STARTUP: overview
+#+FILETAGS: :atlas:physics:
+
+* Measurement and modeling
+- Course [[https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/][MIT OpenCourseWare · Classical Mechanics]]
+- Course [[https://www.coursera.org/learn/physics-101-forces-kinematics][Coursera · Physics 101 - Forces and Kinematics]]
+- [ ] F01 Visual and spatial reasoning
+  - [[https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams][Sketches and free-body diagrams]]
+- [ ] F02 Mathematical modeling
+  - [[https://openstax.org/books/university-physics-volume-1/pages/1-1-the-scope-and-scale-of-physics][Models, theories and physical laws]]
+- [ ] F03 Dimensional reasoning
+  - [[https://openstax.org/books/university-physics-volume-1/pages/1-4-dimensional-analysis][Dimensional consistency]]
+- [ ] F04 Fermi estimation
+  - [[https://openstax.org/books/university-physics-volume-1/pages/1-5-estimates-and-fermi-calculations][Orders of magnitude]]
+- [ ] F05 Measurement uncertainty
+  - [[https://openstax.org/books/university-physics-volume-1/pages/1-6-significant-figures][Precision and uncertainty]]
+- [ ] F06 Units and significant figures
+  - [[https://openstax.org/books/university-physics-volume-1/pages/1-2-units-and-standards][SI base units]]
+
+* Motion
+- Course [[https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/][MIT OpenCourseWare · Classical Mechanics]]
+- Course [[https://www.coursera.org/learn/physics-101-forces-kinematics][Coursera · Physics 101 - Forces and Kinematics]]
+- [ ] F07 Reference frames
+  - [[https://openstax.org/books/university-physics-volume-1/pages/4-5-relative-motion-in-one-and-two-dimensions][Relative velocity]]
+- [ ] F08 Position and displacement
+  - [[https://openstax.org/books/university-physics-volume-1/pages/3-1-position-displacement-and-average-velocity][Signed displacement]]
+- [ ] F09 Velocity and acceleration
+  - [[https://openstax.org/books/university-physics-volume-1/pages/3-3-average-and-instantaneous-acceleration][Instantaneous acceleration]]
+- [ ] F10 One-dimensional motion
+  - [[https://openstax.org/books/university-physics-volume-1/pages/3-4-motion-with-constant-acceleration][Constant acceleration]]
+- [ ] F11 Two-dimensional motion
+  - [[https://openstax.org/books/university-physics-volume-1/pages/4-2-acceleration-vector][Vector components of motion]]
+- [ ] F12 Projectile motion
+  - [[https://openstax.org/books/university-physics-volume-1/pages/4-3-projectile-motion][Range and time of flight]]
+- [ ] F13 Circular motion
+  - [[https://openstax.org/books/university-physics-volume-1/pages/4-4-uniform-circular-motion][Centripetal acceleration]]
+
+* Forces and energy
+- Course [[https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/][MIT OpenCourseWare · Classical Mechanics]]
+- Course [[https://www.coursera.org/learn/physics-101-energy-momentum][Coursera · Physics 101 - Energy and Momentum]]
+- [ ] F14 Newton's laws
+  - [[https://openstax.org/books/university-physics-volume-1/pages/5-3-newtons-second-law][Net force and acceleration]]
+- [ ] F15 Free-body diagrams
+  - [[https://openstax.org/books/university-physics-volume-1/pages/5-7-drawing-free-body-diagrams][Isolating a body]]
+- [ ] F16 Friction and resistance
+  - [[https://openstax.org/books/university-physics-volume-1/pages/6-2-friction][Static and kinetic friction]]
+- [ ] F17 Work and energy
+  - [[https://openstax.org/books/university-physics-volume-1/pages/7-3-work-energy-theorem][Work–energy theorem]]
+- [ ] F18 Conservation of energy
+  - [[https://openstax.org/books/university-physics-volume-1/pages/8-3-conservation-of-energy][Mechanical energy]]
+- [ ] F19 Power and efficiency
+  - [[https://openstax.org/books/university-physics-volume-1/pages/7-4-power][Rate of energy transfer]]
+- [ ] F20 Momentum and impulse
+  - [[https://openstax.org/books/university-physics-volume-1/pages/9-2-impulse-and-collisions][Impulse–momentum theorem]]
+- [ ] F21 Collisions
+  - [[https://openstax.org/books/university-physics-volume-1/pages/9-4-types-of-collisions][Elastic and inelastic collisions]]
+
+* Rotation and equilibrium
+- Course [[https://ocw.mit.edu/courses/8-01sc-classical-mechanics-fall-2016/][MIT OpenCourseWare · Classical Mechanics]]
+- Course [[https://www.coursera.org/learn/physics-101-rotational-motion-gravitation][Coursera · Physics 101 - Rotational Motion and Gravitation]]
+- [ ] F22 Rotational motion
+  - [[https://openstax.org/books/university-physics-volume-1/pages/10-1-rotational-variables][Angular velocity and acceleration]]
+- [ ] F23 Torque
+  - [[https://openstax.org/books/university-physics-volume-1/pages/10-6-torque][Lever arms and force direction]]
+- [ ] F24 Moment of inertia
+  - [[https://openstax.org/books/university-physics-volume-1/pages/10-5-calculating-moments-of-inertia][Mass distribution]]
+- [ ] F25 Angular momentum
+  - [[https://openstax.org/books/university-physics-volume-1/pages/11-3-conservation-of-angular-momentum][Angular momentum conservation]]
+- [ ] F26 Gravitation
+  - [[https://openstax.org/books/university-physics-volume-1/pages/13-1-newtons-law-of-universal-gravitation][Universal gravitation]]
+- [ ] F27 Mechanical equilibrium
+  - [[https://openstax.org/books/university-physics-volume-1/pages/12-1-conditions-for-static-equilibrium][Static equilibrium conditions]]
+- [ ] F28 Elasticity
+  - [[https://openstax.org/books/university-physics-volume-1/pages/12-3-stress-strain-and-elastic-modulus][Stress, strain and elastic moduli]]
+
+* Oscillations and waves
+- Course [[https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/][MIT OpenCourseWare · Physics III: Vibrations and Waves]]
+- [ ] F29 Simple harmonic motion
+  - [[https://openstax.org/books/university-physics-volume-1/pages/15-1-simple-harmonic-motion][Period and restoring force]]
+- [ ] F30 Damping and resonance
+  - [[https://openstax.org/books/university-physics-volume-1/pages/15-6-forced-oscillations][Driven oscillations]]
+- [ ] F31 Mechanical waves
+  - [[https://openstax.org/books/university-physics-volume-1/pages/16-1-traveling-waves][Transverse and longitudinal waves]]
+- [ ] F32 Interference and superposition
+  - [[https://openstax.org/books/university-physics-volume-1/pages/16-5-interference-of-waves][Constructive and destructive interference]]
+- [ ] F33 Sound and acoustics
+  - [[https://openstax.org/books/university-physics-volume-1/pages/17-1-sound-waves][Sound propagation]]
+
+* Heat and thermodynamics
+- Course [[https://ocw.mit.edu/courses/5-60-thermodynamics-kinetics-spring-2008/][MIT OpenCourseWare · Thermodynamics & Kinetics]]
+- [ ] F34 Temperature and heat
+  - [[https://openstax.org/books/university-physics-volume-2/pages/1-1-temperature-and-thermal-equilibrium][Thermal equilibrium]]
+- [ ] F35 Heat capacity
+  - [[https://openstax.org/books/university-physics-volume-2/pages/1-4-heat-transfer-specific-heat-and-calorimetry][Specific heat and calorimetry]]
+- [ ] F36 Heat transfer
+  - [[https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer][Conduction, convection and radiation]]
+- [ ] F37 Laws of thermodynamics
+  - [[https://openstax.org/books/university-physics-volume-2/pages/3-3-first-law-of-thermodynamics][Energy balance and the first law]]
+- [ ] F38 Entropy
+  - [[https://openstax.org/books/university-physics-volume-2/pages/4-6-entropy][Entropy change]]
+- [ ] F39 Thermal resistance
+  - [[https://openstax.org/books/university-physics-volume-2/pages/1-6-mechanisms-of-heat-transfer][Insulation and heat flow]]
+
+* Electricity and circuits
+- Course [[https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/][MIT OpenCourseWare · Physics II: Electricity and Magnetism]]
+- Course [[https://www.coursera.org/learn/physics-102-electric-charges-fields][Coursera · Physics 102 - Electric Charges and Fields]]
+- [ ] F40 Electric charge and Coulomb's law
+  - [[https://openstax.org/books/university-physics-volume-2/pages/5-3-coulombs-law][Force between charges]]
+- [ ] F41 Electric fields
+  - [[https://openstax.org/books/university-physics-volume-2/pages/5-4-electric-field][Superposition of fields]]
+- [ ] F42 Electric potential
+  - [[https://openstax.org/books/university-physics-volume-2/pages/7-2-electric-potential-and-potential-difference][Potential difference]]
+- [ ] F43 Gauss's law
+  - [[https://openstax.org/books/university-physics-volume-2/pages/6-2-explaining-gausss-law][Flux and enclosed charge]]
+- [ ] F44 Capacitance
+  - [[https://openstax.org/books/university-physics-volume-2/pages/8-1-capacitors-and-capacitance][Charge storage]]
+- [ ] F45 Current and resistance
+  - [[https://openstax.org/books/university-physics-volume-2/pages/9-3-resistivity-and-resistance][Resistivity and geometry]]
+- [ ] F46 Electrical power
+  - [[https://openstax.org/books/university-physics-volume-2/pages/9-5-electrical-energy-and-power][Energy in a circuit]]
+
+* Magnetism and fields
+- Course [[https://ocw.mit.edu/courses/8-02-physics-ii-electricity-and-magnetism-spring-2019/][MIT OpenCourseWare · Physics II: Electricity and Magnetism]]
+- [ ] F47 Magnetic fields
+  - [[https://openstax.org/books/university-physics-volume-2/pages/11-2-magnetic-fields-and-lines][Fields and field lines]]
+- [ ] F48 Magnetic forces
+  - [[https://openstax.org/books/university-physics-volume-2/pages/11-3-motion-of-a-charged-particle-in-a-magnetic-field][Particle trajectories]]
+- [ ] F49 Electromagnetic induction
+  - [[https://openstax.org/books/university-physics-volume-2/pages/13-1-faradays-law][Faraday's law]]
+- [ ] F50 Inductance
+  - [[https://openstax.org/books/university-physics-volume-2/pages/14-2-self-inductance-and-inductors][Self-inductance]]
+- [ ] F51 Maxwell's equations
+  - [[https://openstax.org/books/university-physics-volume-2/pages/16-1-maxwells-equations-and-electromagnetic-waves][Displacement current]]
+- [ ] F52 Electromagnetic waves
+  - [[https://openstax.org/books/university-physics-volume-2/pages/16-2-plane-electromagnetic-waves][Plane waves]]
+
+* Optics and modern physics
+- Course [[https://ocw.mit.edu/courses/8-04-quantum-physics-i-spring-2016/][MIT OpenCourseWare · Quantum Physics I]]
+- Course [[https://ocw.mit.edu/courses/8-03sc-physics-iii-vibrations-and-waves-fall-2016/][MIT OpenCourseWare · Physics III: Vibrations and Waves]]
+- [ ] F53 Reflection and refraction
+  - [[https://openstax.org/books/university-physics-volume-3/pages/1-3-refraction][Snell's law]]
+- [ ] F54 Geometric optics
+  - [[https://openstax.org/books/university-physics-volume-3/pages/2-4-thin-lenses][Thin lenses]]
+- [ ] F55 Diffraction
+  - [[https://openstax.org/books/university-physics-volume-3/pages/4-1-single-slit-diffraction][Single-slit diffraction]]
+- [ ] F56 Wave-particle duality
+  - [[https://openstax.org/books/university-physics-volume-3/pages/6-5-de-broglies-matter-waves][Matter waves]]
+- [ ] F57 Photoelectric effect
+  - [[https://openstax.org/books/university-physics-volume-3/pages/6-2-photoelectric-effect][Photon energy and work functions]]
+- [ ] F58 Quantum mechanics fundamentals
+  - [[https://openstax.org/books/university-physics-volume-3/pages/7-1-wave-functions][Wave functions and probability]]
+- [ ] F59 Semiconductor physics
+  - [[https://openstax.org/books/university-physics-volume-3/pages/9-6-semiconductors-and-doping][Bands and dopants]]
+- [ ] F60 Special relativity
+  - [[https://openstax.org/books/university-physics-volume-3/pages/5-1-invariance-of-physical-laws][Postulates and inertial frames]]

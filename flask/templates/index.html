@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Atlas · {{ category }}</title>
+  <style>{% include 'atlas.css' %}</style>
+</head>
+<body>
+  <header>
+    <div class="wrap top">
+      <div class="brand"><svg width="35" height="34" viewBox="0 0 36 34" aria-hidden="true"><path d="M2 29 17 3 33 29Z" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linejoin="round"/><path d="M9 29 17 15 25 29Z" fill="currentColor"/><circle cx="27" cy="9" r="4" fill="#008571"/></svg>Atlas</div>
+      <label class="search">
+        <svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.7" fill="none"/><path stroke="currentColor" stroke-width="2" d="M13 13 18 18"/></svg>
+        <input id="search" type="search" aria-label="Search all subjects" placeholder="Find a concept or course">
+      </label>
+      <div class="overall"><span id="total" aria-live="polite"></span><progress aria-label="Overall progress" id="bar" max="{{ rows|length }}" value="0"></progress></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div class="intro">
+      <div><div class="kicker">Category {{ category_number }} &nbsp; / &nbsp; Learning roadmap</div><h1>{{ category }}</h1></div>
+      <div class="save" id="saved" role="status">{{ "Demo · Saved in this browser" if demo else "Shared progress · Flask" }}</div>
+    </div>
+    <nav aria-label="Subjects" id="subjects"></nav>
+    <div class="layout">
+      <section id="map" aria-label="Roadmap">
+        <div class="chapter">
+          <div class="kicker" id="section-number"></div>
+          <div class="select-wrap"><select id="chapter" aria-label="Choose a section"></select></div>
+        </div>
+        <div id="results" aria-live="polite" hidden></div>
+        <div id="path"></div>
+        <div class="browse"><button id="prev-section">Previous section</button><button id="next-section">Next section</button></div>
+      </section>
+      <aside id="lesson" aria-label="Selected topic" tabindex="-1">
+        <div class="kicker" id="id-label"></div>
+        <h2 id="title"></h2>
+        <div class="states" role="group" aria-label="Study status">
+          <button data-state="new">New</button><button data-state="studying">Studying</button><button data-state="done">Complete</button>
+        </div>
+        <div id="resources"></div>
+        <div id="extra"></div>
+        <div class="browse"><button id="back-map">View map</button><button id="next-topic">Next topic</button></div>
+      </aside>
+    </div>
+    {% if not demo %}
+      <details class="notebook"><summary>Original study notes and readiness checklist</summary>
+        {% with blocks = sections.get('Goal', []) %}{% include 'blocks.html' %}{% endwith %}
+        {% include 'foundations.html' %}
+        <p><a href="/python-for-ai.org">Python notes</a> · <a href="/math.org">Math notes</a> · <a href="/physics.org">Physics notes</a></p>
+      </details>
+    {% endif %}
+    <noscript>JavaScript is required to explore this map.</noscript>
+  </main>
+  <script id="atlas-data" type="application/json">{{ dict(rows=rows, progress=progress, selected=selected, demo=demo)|tojson }}</script>
+  <script>{% include 'atlas.js' %}</script>
+</body>
+</html>
