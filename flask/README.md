@@ -1,4 +1,4 @@
-# Atlas · Category 1 · Physics Foundations
+# Atlas · Physics Foundations and Computer Science
 
 Open atlas-demo.html in a browser for an independent demo. It starts with
 empty progress and saves in that browser where storage is available.
@@ -28,8 +28,8 @@ can change the shared record.
 
 ## Content
 
-The app reads the Org files in 01-foundations-for-physics on each request.
-There are 187 main topics across three subject views. Python has 52 nodes,
+The app reads both category folders on each request. C2 contains 90 Computer Science topics in ten sections, with exercises and section readings. Open #CS01 through #CS90 or /topic/188 through /topic/277. Together the categories contain 277 topics.
+C1 has 187 main topics across three subject views. Python has 52 nodes,
 mathematics 75 and physics 60. Each subject has its own short codes.
 Section headings group related courses. Indented Org links are resource
 subnodes. Clicking a resource does not mark the parent node complete.
