@@ -1,0 +1,165 @@
+#+TITLE: Atlas C3 — Linux and Networking
+
+* Shell and filesystem
+- [ ] LN01 Working directory and paths
+  - Course [[https://pwn.college/linux-luminarium/paths/][pwn.college · Pondering Paths]]
+  - Course [[https://www.coursera.org/learn/hands-on-introduction-to-linux-commands-and-shell-scripting][IBM · Linux Commands and Shell Scripting]]
+- [ ] LN02 Linux directory hierarchy
+  - Course [[https://www.coursera.org/learn/linux-commands-and-shell-scripting-bits][Coursera · Linux Commands & Shell Scripting]]
+  - Course [[https://www.coursera.org/learn/hands-on-introduction-to-linux-commands-and-shell-scripting][IBM · Linux Commands and Shell Scripting]]
+- [ ] LN03 File operations
+  - Course [[https://pwn.college/linux-luminarium/commands/][pwn.college · Comprehending Commands]]
+- [ ] LN04 Links and inodes
+  - Course [[https://www.coursera.org/learn/linux-commands-and-shell-scripting-bits][Coursera · Linux Commands & Shell Scripting]]
+- [ ] LN05 File discovery
+  - Course [[https://pwn.college/linux-luminarium/commands/][pwn.college · Comprehending Commands]]
+
+* Shell automation
+- [ ] LN06 Streams and redirection
+  - Course [[https://pwn.college/linux-luminarium/piping/][pwn.college · Practicing Piping]]
+- [ ] LN07 Pipelines
+  - Course [[https://pwn.college/linux-luminarium/piping/][pwn.college · Practicing Piping]]
+  - Course [[https://www.coursera.org/learn/hands-on-introduction-to-linux-commands-and-shell-scripting][IBM · Linux Commands and Shell Scripting]]
+- [ ] LN08 Text patterns
+  - Course [[https://pwn.college/linux-luminarium/commands/][pwn.college · Comprehending Commands]]
+  - Course [[https://www.coursera.org/learn/hands-on-introduction-to-linux-commands-and-shell-scripting][IBM · Linux Commands and Shell Scripting]]
+- [ ] LN09 Quoting and expansion
+  - Course [[https://www.coursera.org/learn/shell-programming-essentials][Coursera · Shell Programming Essentials]]
+- [ ] LN10 Exit codes and conditionals
+  - Course [[https://pwn.college/linux-luminarium/chaining/][pwn.college · Chaining Commands]]
+  - Course [[https://www.coursera.org/learn/shell-programming-essentials][Coursera · Shell Programming Essentials]]
+- [ ] LN11 Loops and functions
+  - Course [[https://www.coursera.org/learn/linux-shell-scripting-build-automate-troubleshoot][Coursera · Linux Shell Scripting]]
+
+* Users and storage
+- [ ] LN12 Users and groups
+  - Course [[https://pwn.college/linux-luminarium/users/][pwn.college · Untangling Users]]
+  - Course [[https://www.coursera.org/learn/linux-foundations][Coursera · Linux Foundations]]
+- [ ] LN13 Permission bits
+  - Course [[https://pwn.college/linux-luminarium/permissions/][pwn.college · Perceiving Permissions]]
+  - Course [[https://www.coursera.org/learn/linux-foundations][Coursera · Linux Foundations]]
+- [ ] LN14 Directory permissions
+  - Course [[https://pwn.college/linux-luminarium/permissions/][pwn.college · Perceiving Permissions]]
+  - Course [[https://www.coursera.org/learn/linux-foundations][Coursera · Linux Foundations]]
+- [ ] LN15 Default permissions
+  - Course [[https://www.coursera.org/learn/linux-foundations][Coursera · Linux Foundations]]
+- [ ] LN16 Mount points and free space
+  - Course [[https://www.coursera.org/learn/pearson-linux-fundamentals-essential-administration-tasks][Pearson · Essential Administration Tasks]]
+  - [[https://man7.org/linux/man-pages/man1/df.1.html][GNU Coreutils · Free space by filesystem]]
+- [ ] LN17 Archives and recovery
+  - Course [[https://www.coursera.org/learn/linux-administration-essentials][Coursera · Linux Administration Essentials]]
+
+* Processes and software
+- [ ] LN18 Process trees
+  - Course [[https://pwn.college/linux-luminarium/processes/][pwn.college · Processes and Jobs]]
+  - Course [[https://www.coursera.org/learn/pearson-linux-fundamentals-operating-running-systems][Pearson · Operating Running Systems]]
+- [ ] LN19 Job control
+  - Course [[https://pwn.college/linux-luminarium/processes/][pwn.college · Processes and Jobs]]
+- [ ] LN20 Signals and cleanup
+  - Course [[https://www.coursera.org/learn/pearson-linux-fundamentals-operating-running-systems][Pearson · Operating Running Systems]]
+  - Course [[https://pwn.college/linux-luminarium/processes/][pwn.college · Processes and Jobs]]
+  - [[https://man7.org/linux/man-pages/man1/trap.1p.html][POSIX · Shell signal handlers and cleanup]]
+- [ ] LN21 Environment variables
+  - Course [[https://pwn.college/linux-luminarium/variables/][pwn.college · Shell Variables]]
+- [ ] LN22 Packages and dependencies
+  - Course [[https://www.coursera.org/learn/pearson-linux-fundamentals-operating-running-systems][Pearson · Operating Running Systems]]
+- [ ] LN23 Resource usage
+  - Course [[https://www.coursera.org/learn/pearson-linux-fundamentals-operating-running-systems][Pearson · Operating Running Systems]]
+
+* Linux services
+- [ ] LN24 Units and dependencies
+  - Course [[https://www.coursera.org/learn/pearson-linux-fundamentals-operating-running-systems][Pearson · Operating Running Systems]]
+  - [[https://man7.org/linux/man-pages/man5/systemd.unit.5.html][systemd · Unit dependencies and ordering]]
+- [ ] LN25 Service lifecycle
+  - Course [[https://www.coursera.org/learn/pearson-linux-fundamentals-operating-running-systems][Pearson · Operating Running Systems]]
+- [ ] LN26 Journal logs
+  - Course [[https://www.coursera.org/learn/pearson-linux-fundamentals-operating-running-systems][Pearson · Operating Running Systems]]
+- [ ] LN27 Timers
+  - Course [[https://www.coursera.org/learn/pearson-linux-fundamentals-operating-running-systems][Pearson · Operating Running Systems]]
+- [ ] LN28 Failure diagnosis
+  - Course [[https://www.coursera.org/learn/pearson-linux-fundamentals-operating-running-systems][Pearson · Operating Running Systems]]
+  - [[https://man7.org/linux/man-pages/man1/systemctl.1.html][systemd · Service status and failed units]]
+
+* Network foundations
+- [ ] LN29 Layers and encapsulation
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+  - Course [[https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccst-networking.html][Cisco · CCST Networking]]
+- [ ] LN30 Latency and throughput
+  - Course [[https://www.coursera.org/learn/packt-foundations-of-computer-networking-c3yh9][Packt · Foundations of Computer Networking]]
+  - Course [[https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccst-networking.html][Cisco · CCST Networking]]
+- [ ] LN31 Ethernet and switching
+  - Course [[https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccst-networking.html][Cisco · CCST Networking]]
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+- [ ] LN32 MAC addresses and ARP
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+  - Course [[https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccst-networking.html][Cisco · CCST Networking]]
+- [ ] LN33 Wireless networks
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+  - Course [[https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccst-networking.html][Cisco · CCST Networking]]
+
+* Addressing and routing
+- [ ] LN34 IPv4 addresses and prefixes
+  - Course [[https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccst-networking.html][Cisco · CCST Networking]]
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+- [ ] LN35 Subnetting
+  - Course [[https://www.cisco.com/c/en/us/support/docs/ip/routing-information-protocol-rip/13790-8.html][Cisco · Host and subnet quantities]]
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+- [ ] LN36 Default gateways
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+  - Course [[https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccst-networking.html][Cisco · CCST Networking]]
+- [ ] LN37 Longest prefix matching
+  - Course [[https://www.cisco.com/c/en/us/td/docs/security/firepower/740/fdm/fptd-fdm-config-guide-740/fptd-fdm-routing.html][Cisco · Routing basics and longest prefix match]]
+- [ ] LN38 DHCP leases
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+  - Course [[https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccst-networking.html][Cisco · CCST Networking]]
+- [ ] LN39 Network address translation
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+- [ ] LN40 IPv6 addressing
+  - Course [[https://www.cisco.com/site/us/en/learn/training-certifications/training/courses/ccst-networking.html][Cisco · CCST Networking]]
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+- [ ] LN41 ICMP and reachability
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+
+* Transport protocols
+- [ ] LN42 Ports and connections
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+- [ ] LN43 UDP datagrams
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+  - Course [[https://www.coursera.org/learn/tcp-ip-advanced][Coursera · TCP/IP and Advanced Topics]]
+- [ ] LN44 TCP connection setup
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+  - Course [[https://www.coursera.org/learn/tcp-ip-advanced][Coursera · TCP/IP and Advanced Topics]]
+- [ ] LN45 Reliable delivery
+  - Course [[https://www.coursera.org/learn/odc-tcpip-and-internet][Coursera · TCP/IP and Internet]]
+- [ ] LN46 Flow and congestion control
+  - Course [[https://www.coursera.org/learn/tcp-ip-advanced][Coursera · TCP/IP and Advanced Topics]]
+
+* Application protocols
+- [ ] LN47 DNS resolution
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+- [ ] LN48 DNS records and caching
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+  - Course [[https://www.cisco.com/c/en/us/support/docs/ip/domain-name-system-dns/12684-dns-resource.html][Cisco · DNS resource records and TTL]]
+- [ ] LN49 HTTP requests and responses
+  - Course [[https://www.coursera.org/learn/apis][Meta · APIs]]
+- [ ] LN50 HTTP caching
+  - Course [[https://www.coursera.org/learn/python-pyramid-beginners][Coursera · Python Pyramid – HTTP caching]]
+  - [[https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching][MDN · Cache freshness and revalidation]]
+- [ ] LN51 End-to-end request path
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+  - Course [[https://www.coursera.org/learn/apis][Meta · APIs]]
+  - [[https://developer.mozilla.org/en-US/docs/Web/Performance/Guides/How_browsers_work][MDN · From DNS lookup to page rendering]]
+
+* Socket programming
+- [ ] LN52 Loopback and sockets
+  - Course [[https://www.coursera.org/learn/network-programming-client-server-programming-odc][Coursera · Network Programming and Client-Server Programming]]
+  - [[https://docs.python.org/3/library/socketserver.html][Python · TCP servers on localhost]]
+- [ ] LN53 TCP echo service
+  - Course [[https://www.coursera.org/learn/network-programming-client-server-programming-odc][Coursera · Network Programming and Client-Server Programming]]
+  - [[https://docs.python.org/3/library/socket.html#example][Python · TCP echo server and client]]
+- [ ] LN54 Message framing
+  - Course [[https://www.coursera.org/learn/network-programming-client-server-programming-odc][Coursera · Network Programming and Client-Server Programming]]
+  - [[https://docs.python.org/3/howto/sockets.html][Python · Message lengths and delimiters]]
+- [ ] LN55 Connection errors and HTTP status codes
+  - Course [[https://www.coursera.org/learn/computer-networking][Google · The Bits and Bytes of Computer Networking]]
+  - Course [[https://www.coursera.org/learn/apis][Meta · APIs]]

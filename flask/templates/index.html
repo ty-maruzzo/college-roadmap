@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <title>Atlas · {{ category }}</title>
+  <title>Atlas · Learning roadmap</title>
   <style>{% include 'atlas.css' %}</style>
 </head>
 <body>
@@ -18,8 +18,9 @@
     </div>
   </header>
   <main class="wrap">
+    <nav id="categories" aria-label="Categories"></nav>
     <div class="intro">
-      <div><div class="kicker">Category {{ category_number }} &nbsp; / &nbsp; Learning roadmap</div><h1>{{ category }}</h1></div>
+      <div><div class="kicker"><span id="category-number">Category {{ category_number }}</span> &nbsp; / &nbsp; Learning roadmap</div><h1 id="category-title">{{ category }}</h1></div>
       <div class="save" id="saved" role="status">{{ "Demo · Saved in this browser" if demo else "Shared progress · Flask" }}</div>
     </div>
     <nav aria-label="Subjects" id="subjects"></nav>
@@ -45,7 +46,9 @@
       </aside>
     </div>
     {% if not demo %}
-      <details class="notebook"><summary>Original study notes and readiness checklist</summary>
+      <p id="ln-source" hidden><a href="/linux-and-networking.org">Linux and Networking study checklist</a></p>
+      <p id="cs-source" hidden><a href="/computer-science.org">Computer Science study checklist</a></p>
+      <details id="notebook" class="notebook"><summary>Original study notes and readiness checklist</summary>
         {% with blocks = sections.get('Goal', []) %}{% include 'blocks.html' %}{% endwith %}
         {% include 'foundations.html' %}
         <p><a href="/python-for-ai.org">Python notes</a> · <a href="/math.org">Math notes</a> · <a href="/physics.org">Physics notes</a></p>

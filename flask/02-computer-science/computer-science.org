@@ -1,0 +1,211 @@
+#+TITLE: Atlas C2 — Computer Science
+
+* Discrete Mathematics
+- Course [[https://ocw.mit.edu/courses/6-042j-mathematics-for-computer-science-spring-2015/][MIT · Mathematics for Computer Science]]
+- [ ] CS01 Propositional logic
+  Practice: Make a truth table for “has a ticket or is on the guest list.”
+- [ ] CS02 Predicate logic
+  Practice: Negate “every student submitted at least one assignment” in plain English.
+- [ ] CS03 Sets and set operations
+  Practice: Find students enrolled in both Python and physics using two sets.
+- [ ] CS04 Relations and functions
+  Practice: Decide whether mapping each student to their classes defines a function to a single class.
+- [ ] CS05 Direct proof and contradiction
+  Practice: Prove that the sum of two even numbers is even, then rule out an odd sum.
+- [ ] CS06 Mathematical induction
+  Practice: Prove the formula for the sum of the first n positive integers.
+- [ ] CS07 Counting and combinatorics
+  Practice: Count the ways to choose two team members from five, then assign them distinct roles.
+- [ ] CS08 Recurrence relations
+  Practice: Write a recurrence for the number of comparisons in binary search and trace it for 16 items.
+
+* Data Structures
+- Course [[https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/][MIT · Introduction to Algorithms]]
+- [ ] CS09 Arrays and dynamic arrays
+  Practice: Draw how an array of capacity four might grow when a fifth value arrives.
+- [ ] CS10 Linked lists
+  Practice: Draw the links before and after removing the middle of three nodes.
+- [ ] CS11 Stacks
+  Practice: Use a stack to check whether parentheses are balanced.
+- [ ] CS12 Queues and deques
+  Practice: Simulate a printer queue and let an urgent job join at the front.
+- [ ] CS13 Hash tables
+  Practice: Place 3, 8 and 13 into five buckets using remainder and handle collisions.
+- [ ] CS14 Trees and tree traversal
+  Practice: Draw a folder tree and list its contents in preorder and postorder.
+- [ ] CS15 Binary search trees
+  Practice: Insert 5, 2, 8, 1 and 3, then trace a search for 3.
+- [ ] CS16 Balanced trees
+  Practice: Compare the heights of two search trees built from seven keys in different orders.
+- [ ] CS17 Heaps and priority queues
+  Practice: Schedule five tasks by priority using Python’s heapq.
+- [ ] CS18 Tries
+  Practice: Draw the shared prefixes of cat, car and cart. Mark each complete word.
+
+* Algorithm Design and Analysis
+- Course [[https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/][MIT · Introduction to Algorithms]]
+- [ ] CS19 Algorithm correctness
+  Practice: Explain why a running maximum stays correct after each new value.
+- [ ] CS20 Time and space complexity
+  Practice: Compare reversing a list in place with building a reversed copy.
+- [ ] CS21 Asymptotic notation
+  Practice: Classify a single loop and a nested loop using tight growth bounds.
+- [ ] CS22 Linear and binary search
+  Practice: Count the probes needed to find 15 in the sorted numbers 1 through 16.
+- [ ] CS23 Elementary sorting algorithms
+  Practice: Trace insertion sort and selection sort on the same five numbers.
+- [ ] CS24 Merge sort and quicksort
+  Practice: Draw one merge and one partition using the same six numbers.
+- [ ] CS25 Recursion
+  Practice: Trace the call stack for factorial of four and identify the base case.
+- [ ] CS26 Divide and conquer
+  Practice: Find the largest item by splitting a list into halves and combining answers.
+- [ ] CS27 Greedy algorithms
+  Practice: Try making 6 with coins worth 1, 3 and 4. Does taking the largest first work?
+- [ ] CS28 Dynamic programming
+  Practice: Build a table of minimum coin counts for amounts 0 through 6 using 1, 3 and 4.
+- [ ] CS29 Backtracking
+  Practice: Place four queens on a small board and record where you undo a choice.
+- [ ] CS30 Introduction to P and NP
+  Practice: Compare finding a route through every city once with checking a proposed route.
+
+* Graph Theory
+- Course [[https://ocw.mit.edu/courses/6-006-introduction-to-algorithms-spring-2020/][MIT · Introduction to Algorithms]]
+- [ ] CS31 Graph terminology
+  Practice: Model four towns and their roads. Count the degree of each vertex.
+- [ ] CS32 Graph representations
+  Practice: Convert your road map into an adjacency list and a matrix.
+- [ ] CS33 Breadth-first search
+  Practice: Find every town within two hops of your starting point.
+- [ ] CS34 Depth-first search
+  Practice: Trace a depth-first walk and mark each time you backtrack.
+- [ ] CS35 Shortest-path algorithms
+  Practice: Use Dijkstra’s algorithm on four towns with positive travel times.
+- [ ] CS36 Minimum spanning trees
+  Practice: Choose the cheapest cables that connect five buildings.
+- [ ] CS37 Topological sorting
+  Practice: Order six classes so that every prerequisite comes first.
+- [ ] CS38 Connectivity and cycles
+  Practice: Remove one road and check whether all towns are still connected and any cycles remain.
+
+* Computer Organization and Architecture
+- Course [[https://www.nand2tetris.org/][Nand2Tetris · From NAND to Tetris]]
+- [ ] CS39 Number systems
+  Practice: Represent 42 in binary and hexadecimal and convert it back.
+- [ ] CS40 Binary arithmetic
+  Practice: Add two four-bit numbers and show when a carry exceeds four bits.
+- [ ] CS41 Boolean algebra and logic gates
+  Practice: Build XOR from AND, OR and NOT and check all four inputs.
+- [ ] CS42 Digital circuits
+  Practice: Combine two half adders to build a one-bit full adder.
+- [ ] CS43 CPU organization
+  Practice: Draw the path from two registers through the arithmetic unit to a result register.
+- [ ] CS44 Assembly language fundamentals
+  Practice: Express a sum of three numbers using loads, additions and a store.
+- [ ] CS45 Instruction execution
+  Practice: Trace the fetch, decode and execute steps of one addition.
+- [ ] CS46 Memory hierarchy
+  Practice: Order registers, cache, RAM and disk by typical access time.
+- [ ] CS47 Cache and performance
+  Practice: Count cache misses for sequential and strided reads using four items per cache line.
+- [ ] CS48 GPU fundamentals
+  Practice: Split a grayscale image into independent pixel operations and assign them to threads.
+
+* Operating Systems
+- Course [[https://pages.cs.wisc.edu/~remzi/OSTEP/][Wisconsin · Operating Systems in Three Easy Pieces]]
+- [ ] CS49 Operating system architecture
+  Practice: List the services involved when a text editor saves a file.
+- [ ] CS50 Kernel and user space
+  Practice: Trace a file read from a program through a system call and back.
+- [ ] CS51 Processes
+  Practice: Inspect a process tree and identify a parent and two children.
+- [ ] CS52 Threads
+  Practice: Mark which variables two threads share and which belong to each call stack.
+- [ ] CS53 CPU scheduling
+  Practice: Draw a round-robin schedule for three jobs with a two-tick time slice.
+- [ ] CS54 Process synchronization
+  Practice: Interleave two counter increments to lose an update, then add a lock.
+- [ ] CS55 Deadlocks
+  Practice: Draw two workers waiting for each other’s tools and choose a safe lock order.
+- [ ] CS56 Memory management
+  Practice: Fit three requests into a list of free blocks using first fit.
+- [ ] CS57 Virtual memory
+  Practice: Translate a virtual address using a four-entry page table and 1 KiB pages.
+- [ ] CS58 File systems and I/O
+  Practice: Trace how a directory entry leads to a file’s contents.
+
+* Database Management Systems
+- Course [[https://cs50.harvard.edu/sql/][Harvard · CS50 SQL]]
+- [ ] CS59 Database models
+  Practice: Sketch a library catalog as documents and as tables.
+- [ ] CS60 Entity-relationship diagrams
+  Practice: Draw the relationships between readers, books and loans.
+- [ ] CS61 Relational databases
+  Practice: Choose primary and foreign keys for your library tables.
+- [ ] CS62 SQL fundamentals
+  Practice: Write a query that lists overdue loans in due-date order.
+- [ ] CS63 Joins and aggregation
+  Practice: Count loans per reader, including readers with zero loans.
+- [ ] CS64 Normalization
+  Practice: Remove repeated author details from a book table.
+- [ ] CS65 Indexing and query performance
+  Practice: Compare SQLite query plans before and after indexing a title column.
+- [ ] CS66 Transactions and ACID
+  Practice: Simulate a failed checkout and roll back both the loan and inventory changes.
+
+* Software Engineering
+- Course [[https://web.mit.edu/6.031/www/sp22/][MIT · Software Construction]]
+- [ ] CS67 Software development lifecycle
+  Practice: Plan a small feature from a user request through release.
+- [ ] CS68 Requirements engineering
+  Practice: Write three testable acceptance criteria for an Atlas bookmark.
+- [ ] CS69 Object-oriented design
+  Practice: Assign responsibilities to a book, a reader and a loan.
+- [ ] CS70 SOLID principles
+  Practice: Separate report formatting from file storage and explain the benefit.
+- [ ] CS71 Design patterns
+  Practice: Use the strategy pattern to switch between two grading rules.
+- [ ] CS72 Software architecture
+  Practice: Draw the interface, application logic and database of a study tracker.
+- [ ] CS73 Software testing
+  Practice: Test an average function with typical, empty and single-item inputs.
+- [ ] CS74 Maintenance and refactoring
+  Practice: Extract repeated validation into a function and rerun the tests.
+
+* Programming Languages
+- Course [[https://www.plai.org/][Brown · Programming Languages Application and Interpretation]]
+- [ ] CS75 Programming paradigms
+  Practice: Solve a scoring task with a loop and with an object that keeps score.
+- [ ] CS76 Functional programming
+  Practice: Filter and transform a list of grades without changing the input.
+- [ ] CS77 Type systems
+  Practice: Predict how Python and C handle adding a number to a floating-point value.
+- [ ] CS78 Scope and variable lifetime
+  Practice: Trace a function with a local variable that shadows an outer name.
+- [ ] CS79 Pointers and memory allocation
+  Practice: Allocate an array in C, check the result, use it and free it once.
+- [ ] CS80 Garbage collection
+  Practice: Draw object references and identify unreachable objects after dropping a list.
+- [ ] CS81 Compilers and interpreters
+  Practice: Tokenize 2 + 3 * 4 and sketch the expression tree an interpreter could evaluate.
+- [ ] CS82 Runtime environments
+  Practice: Compare the steps used to run a Python script and a compiled C program.
+
+* Parallel and Distributed Computing
+- Course [[https://www.distributed-systems.net/index.php/books/ds4/][Distributed Systems · Fourth edition]]
+- [ ] CS83 Concurrency and parallelism
+  Practice: Sketch two tasks interleaved on one core and running together on two.
+- [ ] CS84 Multithreaded programming
+  Practice: Split a list between two workers and combine their partial sums.
+- [ ] CS85 Asynchronous programming
+  Practice: Run two simulated waits with asyncio and compare elapsed time with sequential waits.
+- [ ] CS86 Interprocess communication
+  Practice: Send a message through a pipe and have a second process acknowledge it.
+- [ ] CS87 Client-server architecture
+  Practice: Diagram a browser requesting a lesson from a Flask server.
+- [ ] CS88 Distributed systems fundamentals
+  Practice: Trace a request across two services and mark where delays can occur.
+- [ ] CS89 Replication and consistency
+  Practice: Show how a delayed replica could return yesterday’s progress.
+- [ ] CS90 Fault tolerance
+  Practice: Design a retry for saving progress that avoids counting a completion twice.

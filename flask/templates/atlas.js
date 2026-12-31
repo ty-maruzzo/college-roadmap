@@ -1,10 +1,12 @@
 (() => {
   const el = id => document.getElementById(id);
   const {rows, progress, selected, demo} = JSON.parse(el('atlas-data').textContent);
-  const subjects = {M:'Mathematics', F:'Physics', P:'Python'};
-  if (rows.some(n => !subjects[n.code[0]])) subjects.C = 'Notes';
+  const categories = {1:'Physics Foundations', 2:'Computer Science', 3:'Linux and Networking'};
+  const subjects = {M:'Mathematics', F:'Physics', P:'Python', CS:categories[2], LN:categories[3]};
+  const subjectOf = n => n.code.replace(/\d.*$/, '');
+  if (rows.some(n => subjectOf(n) === 'C')) subjects.C = 'Notes';
   const tracks = Object.fromEntries(Object.keys(subjects).map(key => [
-    key, rows.filter(n => n.code[0] === key).sort((a,b) => a.code.localeCompare(b.code))
+    key, rows.filter(n => subjectOf(n) === key).sort((a,b) => a.code.localeCompare(b.code))
   ]));
   const make = (tag, text, cls) => {
     const node = document.createElement(tag);
@@ -23,7 +25,7 @@
   const resume = list => list.find(n => status(n) === 'studying') || list.find(n => status(n) === 'new') || list[0];
   const byHash = () => rows.find(n => n.code === location.hash.slice(1));
   let current = byHash() || rows.find(n => n.id === selected) || resume(rows);
-  const label = n => 'C1-' + String(n.id).padStart(2,'0');
+  const label = n => n.category > 1 ? 'C' + n.category + '-' + n.code.slice(2) : 'C1-' + String(n.id).padStart(2,'0');
   const search = el('search');
   const choose = (n, focus = false) => {
     current = n;
@@ -56,7 +58,7 @@
   };
   function drawMap() {
     const term = search.value.toLowerCase().trim();
-    const track = tracks[current.code[0]];
+    const track = tracks[subjectOf(current)];
     const groups = [...new Set(track.map(n => n.group))];
     const index = groups.indexOf(current.group);
     el('chapter').replaceChildren(...groups.map(g => new Option(g,g,false,g===current.group)));
@@ -85,10 +87,29 @@
     el('next-section').onclick = () => change(groups[index+1]);
   }
   function draw() {
-    const subject = current.code[0];
+    const subject = subjectOf(current);
     el('bar').value = done(rows);
     el('total').textContent = done(rows) + ' / ' + rows.length + ' complete';
-    el('subjects').replaceChildren(...Object.keys(subjects).map(s => {
+    const category = current.category;
+    el('category-number').textContent = 'Category ' + category;
+    el('category-title').textContent = categories[category];
+    document.title = 'Atlas · ' + categories[category];
+    el('categories').replaceChildren(...Object.entries(categories).map(([id, name]) => {
+      const list = rows.filter(n => n.category === Number(id));
+      const button = make('button', 'C' + id + ' · ' + name);
+      button.setAttribute('aria-pressed', String(category === Number(id)));
+      button.append(make('span', done(list) + ' / ' + list.length));
+      button.onclick = () => choose(list.includes(current) ? current : resume(list));
+      return button;
+    }));
+    if (!demo) {
+      el('notebook').hidden = category !== 1;
+      el('cs-source').hidden = category !== 2;
+      el('ln-source').hidden = category !== 3;
+    }
+    el('subjects').hidden = category !== 1;
+    const activeSubjects = Object.keys(subjects).filter(s => tracks[s][0].category === category);
+    el('subjects').replaceChildren(...activeSubjects.map(s => {
       const b = make('button',subjects[s]);
       b.setAttribute('aria-pressed',String(s===subject));
       b.append(make('span',done(tracks[s]) + ' / ' + tracks[s].length));
@@ -103,8 +124,14 @@
     }
     const panel = el('resources');
     panel.replaceChildren();
-    if (current.links.length) panel.append(make('h3','Subnodes'),...current.links.map(r => resource(r,false)));
-    if (current.courses.length) panel.append(make('h3','Related courses'),...current.courses.map(r => resource(r,true)));
+    if (current.practice) panel.append(make('h3','Practice'), make('p',current.practice));
+    if (current.category === 3) {
+      panel.append(make('h3','Sources'),...current.courses.map(r => resource(r,true)));
+      if (current.links.length) panel.append(make('h3','Further reading'),...current.links.map(r => resource(r,false)));
+    } else {
+      if (current.links.length) panel.append(make('h3','Subnodes'),...current.links.map(r => resource(r,false)));
+      if (current.courses.length) panel.append(make('h3',current.category === 2 ? 'Section reading' : 'Related courses'),...current.courses.map(r => resource(r,true)));
+    }
     const extra = el('extra');
     extra.replaceChildren();
     if (current.notes.length || current.supporting) {

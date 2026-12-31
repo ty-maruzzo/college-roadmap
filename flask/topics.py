@@ -15,6 +15,8 @@ class Topic(NamedTuple):
     group: str = ""
     links: tuple = ()
     courses: tuple = ()
+    category: int = 1
+    practice: str = ""
 
 
 # The checklist supplies the order, names and hours. Match detailed notes by

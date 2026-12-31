@@ -3,7 +3,7 @@ from pathlib import Path
 
 from flask import Flask, abort, redirect, render_template, request, send_file, url_for
 
-from foundations import (ORIGINAL, PYTHON_SOURCE, SOURCE, MATH_SOURCE, PHYSICS_SOURCE,
+from foundations import (LN_SOURCE, CS_SOURCE, ORIGINAL, PYTHON_SOURCE, SOURCE, MATH_SOURCE, PHYSICS_SOURCE,
                          read_notes, read_python, read_subject)
 from topics import CATEGORY, CATEGORY_NUMBER, Topic, build_topics
 
@@ -27,14 +27,14 @@ def update_progress(topics, number, status, checks, completed):
                        "(category INTEGER, title TEXT, status TEXT, PRIMARY KEY(category, title))")
             if status:
                 db.execute("INSERT OR REPLACE INTO study_progress VALUES (?, ?, ?)",
-                           (CATEGORY_NUMBER, topics[number].title, status))
-            saved = dict(db.execute("SELECT title, status FROM study_progress WHERE category = ?",
-                                    (CATEGORY_NUMBER,)))
-            progress = {i: saved.get(topic.title, "done" if topic.checked else "new")
+                           (topics[number].category, topics[number].title, status))
+            saved = {(category, title): state for category, title, state in db.execute(
+                "SELECT category, title, status FROM study_progress WHERE category IN (1, 2, 3)")}
+            progress = {i: saved.get((topic.category, topic.title), "done" if topic.checked else "new")
                         for i, topic in topics.items()}
             titles = {topic.title for topic in topics.values()}
-            previous = {title: state for title, state in saved.items()
-                        if state != "new" and title not in titles}
+            previous = {title: state for (category, title), state in saved.items()
+                        if category == 1 and state != "new" and title not in titles}
             db.execute("CREATE TABLE IF NOT EXISTS readiness "
                        "(category INTEGER, skill TEXT, checked INTEGER, PRIMARY KEY(category, skill))")
             if completed is not None:
@@ -73,6 +73,16 @@ def physics_resources():
     return send_file(PHYSICS_SOURCE, as_attachment=True)
 
 
+@app.get("/computer-science.org")
+def computer_science_notes():
+    return send_file(CS_SOURCE, as_attachment=True)
+
+
+@app.get("/linux-and-networking.org")
+def linux_networking_notes():
+    return send_file(LN_SOURCE, as_attachment=True)
+
+
 def curriculum():
     sections, plan = read_notes()
     topics = build_topics(sections, plan)
@@ -94,13 +104,19 @@ def curriculum():
             base = topics.get(i, Topic(title, None, item["checked"], [], []))
             topics[i] = base._replace(code=item["code"], group=item["group"],
                                      links=tuple(item["links"]), courses=tuple(item["courses"]))
+    for category, source, prefix in ((2, CS_SOURCE, "CS"), (3, LN_SOURCE, "LN")):
+        for item in read_subject(source, prefix):
+            topics[len(topics) + 1] = Topic(
+                item["title"], None, item["checked"], [], [], code=item["code"],
+                group=item["group"], courses=tuple(item["courses"]), category=category,
+                links=tuple(item["links"]), practice=item.get("practice", ""))
     checks = {skill: marked for kind, rows in sections.get("Readiness checklist", [])
               if kind == "checks" for skill, marked in rows}
     return topics, sections, checks
 
 
 def map_data(topics):
-    return [dict(id=i, code=t.code or node_id(i), group=t.group or "Study notes",
+    return [dict(id=i, category=t.category, practice=t.practice, code=t.code or node_id(i), group=t.group or "Study notes",
                  title="Visual and spatial reasoning" if t.code == "F01" else t.title,
                  hours=t.hours, links=t.links, courses=t.courses, notes=t.subtopics,
                  supporting=render_template("blocks.html", blocks=t.supporting) if t.supporting else "")

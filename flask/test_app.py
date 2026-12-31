@@ -26,9 +26,9 @@ class RoadmapTest(unittest.TestCase):
     def test_count_and_codes(self):
         data = payload(self.client.get("/").text)
         rows = data["rows"]
-        self.assertEqual(len(rows), 187)
-        self.assertEqual(len({r["title"] for r in rows}), 187)
-        self.assertEqual([r["id"] for r in rows], list(range(1, 188)))
+        self.assertEqual(len(rows), 332)
+        self.assertEqual(len({r["title"] for r in rows[:187]}), 187)
+        self.assertEqual([r["id"] for r in rows], list(range(1, 333)))
         for letter, total in [('M',75), ('F',60), ('P',52)]:
             self.assertEqual(sorted(r["code"] for r in rows if r["code"][0] == letter),
                              [f"{letter}{n:02d}" for n in range(1, total+1)])
@@ -40,15 +40,37 @@ class RoadmapTest(unittest.TestCase):
         for prefix, first, last in [('P', 1, 50), ('M', 9, 65), ('F', 5, 60),
                                     ('M', 66, 75), ('P', 51, 52)]:
             expected.extend(f"{prefix}{i:02d}" for i in range(first, last + 1))
-        self.assertEqual([row["code"] for row in rows], expected)
+        self.assertEqual([row["code"] for row in rows[:187]], expected)
         self.assertEqual(rows[174]["title"], 'Special relativity')
-        self.assertEqual(rows[-1]["title"], 'Git and version control')
+        self.assertEqual(rows[186]["title"], 'Git and version control')
+
+        cs = rows[187:277]
+        self.assertEqual([r["code"] for r in cs], [f"CS{i:02d}" for i in range(1, 91)])
+        self.assertEqual(len({r["group"] for r in cs}), 10)
+        self.assertTrue(all(r["category"] == 2 and r["practice"] for r in cs))
+
+    def test_linux_networking(self):
+        rows = payload(self.client.get("/").text)["rows"][277:]
+        self.assertEqual([r["code"] for r in rows], [f"LN{i:02d}" for i in range(1, 56)])
+        self.assertEqual(len({r["title"] for r in rows}), 55)
+        self.assertEqual(len({r["group"] for r in rows}), 10)
+        self.assertTrue(all(r["category"] == 3 and not r["practice"] for r in rows))
+        providers = {urlparse(url).hostname for row in rows for url, _ in row["courses"]}
+        self.assertEqual(providers, {"www.coursera.org", "pwn.college", "www.cisco.com"})
+        self.assertEqual([row["code"] for row in rows if row["links"]],
+                         ["LN16", "LN20", "LN24", "LN28", "LN50", "LN51", "LN52", "LN53", "LN54"])
+        self.assertEqual(len(rows[0]["courses"]), 2)
+        self.assertEqual(len(rows[2]["courses"]), 1)
+        with self.client.get("/linux-and-networking.org") as response:
+            self.assertIn("LN55", response.text)
+            self.assertNotIn("Practice:", response.text)
 
     def test_resources(self):
         rows = payload(self.client.get("/").text)["rows"]
         for topic in rows:
             self.assertTrue(topic["courses"])
-            self.assertTrue(topic["links"])
+            if topic["category"] != 3:
+                self.assertTrue(topic["links"] or topic["practice"])
             for url, title in topic["links"] + topic["courses"]:
                 self.assertTrue(title.strip())
                 self.assertEqual(urlparse(url).scheme, "https")
@@ -76,17 +98,17 @@ class RoadmapTest(unittest.TestCase):
                 self.assertEqual(response.data, src.read_bytes())
 
     def test_all_routes(self):
-        for i in range(1,188):
+        for i in range(1,333):
             r = self.client.get(f"/topic/{i}")
             self.assertEqual(r.status_code, 200)
             self.assertEqual(payload(r.text)["selected"], i)
 
     def test_cross_session_progress(self):
         other = app.test_client()
-        for n in [1,7,13,62,63,120,175,176,187]:
+        for n in [1,7,13,62,63,120,175,176,187,188,277,278,332]:
             response = self.client.post(f"/topic/{n}",data={"status":"done"},headers={"Accept":"application/json"})
             self.assertEqual(response.json["progress"][str(n)], "done")
-        self.assertEqual(list(payload(other.get("/").text)["progress"].values()).count('done'),9)
+        self.assertEqual(list(payload(other.get("/").text)["progress"].values()).count('done'),13)
         for mark in ("studying","new"):
             self.assertEqual(other.post("/topic/13",data={"status":mark}).status_code,303)
             self.assertEqual(payload(self.client.get("/").text)["progress"]["13"],mark)
@@ -128,12 +150,12 @@ class RoadmapTest(unittest.TestCase):
             data = payload(render_map(demo=True))
         self.assertTrue(data["demo"])
         self.assertEqual(data["progress"],{})
-        self.assertEqual(len(data["rows"]),187)
+        self.assertEqual(len(data["rows"]),332)
         demo = Path(__file__).with_name("atlas-demo.html").read_text(encoding="utf-8")
         self.assertEqual(payload(demo)["rows"], data["rows"])
 
     def test_invalid(self):
-        for i in (0,188):
+        for i in (0,333):
             self.assertEqual(self.client.post(f"/topic/{i}",data={"status":"done"}).status_code,404)
         self.assertEqual(self.client.post("/topic/1",data={"status":"bad"}).status_code,400)
 

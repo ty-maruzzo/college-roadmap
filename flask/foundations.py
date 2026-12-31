@@ -44,6 +44,8 @@ def read_notes():
     return sections, plan
 
 
+LN_SOURCE = DIRECTORY.parent / "03-linux-and-networking" / "linux-and-networking.org"
+CS_SOURCE = DIRECTORY.parent / "02-computer-science" / "computer-science.org"
 PYTHON_SOURCE = DIRECTORY / "python-for-ai.org"
 MATH_SOURCE = DIRECTORY / "math.org"
 PHYSICS_SOURCE = DIRECTORY / "physics.org"
@@ -60,16 +62,18 @@ def read_subject(path, prefix):
         elif match := re.fullmatch(r"- (?:Coursera|Course) \[\[(https://[^\]]+)\]\[([^\]]+)\]\]", line):
             courses.append(match.groups())
         elif line.startswith("- "):
-            match = re.fullmatch(r"- \[([ Xx])\] ([PMF]\d+) (.+)", line)
+            match = re.fullmatch(r"- \[([ Xx])\] ((?:[PMF]|CS|LN)\d+) (.+)", line)
             if not group or not match or match[2] != f"{prefix}{len(items) + 1:02d}":
                 raise ValueError(f"Invalid checklist entry in {path.name}: {line}")
             items.append(dict(group=group, code=match[2], title=match[3],
-                              checked=match[1].lower() == "x", courses=courses, links=[]))
+                              checked=match[1].lower() == "x", courses=courses.copy(), links=[]))
+        elif line.startswith("  Practice: "):
+            items[-1]["practice"] = line.removeprefix("  Practice: ")
         elif line.startswith("  - "):
-            link = re.fullmatch(r"  - \[\[(https://[^\]]+)\]\[([^\]]+)\]\]", line)
+            link = re.fullmatch(r"  - (Course )?\[\[(https://[^\]]+)\]\[([^\]]+)\]\]", line)
             if not items or not link or items[-1]["group"] != group:
                 raise ValueError(f"Invalid subnode in {path.name}: {line}")
-            items[-1]["links"].append(link.groups())
+            items[-1]["courses" if link[1] else "links"].append((link[2], link[3]))
     return items
 
 
