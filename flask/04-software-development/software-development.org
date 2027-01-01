@@ -1,0 +1,135 @@
+#+TITLE: Atlas C4 — Software Development and Programming Languages
+#+STARTUP: show2levels
+
+Use a practice copy of Atlas with synthetic data. The API exercises build a small separate service.
+
+* HTML and CSS
+- Course [[https://developer.mozilla.org/en-US/docs/Learn_web_development/Core][MDN · Core modules]]
+- [ ] WD01 Semantic HTML
+  Practice: Mark up a topic page with a heading, navigation and main content.
+- [ ] WD02 Forms and labels
+  Practice: Build a progress selector and associate it with a visible label.
+- [ ] WD03 Keyboard accessibility
+  Practice: Navigate the selector without a mouse and make focus visible.
+- [ ] WD04 CSS cascade and spacing
+  Practice: Inspect a topic card and explain which rule sets its padding.
+- [ ] WD05 Responsive layout
+  Practice: Arrange cards with Grid or Flexbox and check for overflow at 320 pixels.
+
+* JavaScript
+- Course [[https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide][MDN · JavaScript guide]]
+- Course [[https://developer.mozilla.org/en-US/docs/Web/API/Fetch_API/Using_Fetch][MDN · Fetch API]]
+- [ ] WD06 Functions and scope
+  Practice: Write a function that computes completion without changing global state.
+- [ ] WD07 Arrays and objects
+  Practice: Filter a list of topics by status and count the results.
+- [ ] WD08 Modules and exports
+  Practice: Import the count function into a separate view module.
+- [ ] WD09 DOM updates
+  Practice: Render topic titles as text inside a list.
+- [ ] WD10 Events and state
+  Practice: Update a progress counter when a learner changes a selection.
+- [ ] WD11 Promises and async functions
+  Practice: Display a loading indicator and clear it after success or failure.
+- [ ] WD12 Fetch API and JSON
+  Practice: Fetch a sample topic and distinguish a missing topic from a network failure.
+
+* TypeScript
+- Course [[https://www.typescriptlang.org/docs/handbook/2/everyday-types.html][TypeScript · Everyday types]]
+- [ ] WD13 Object types and interfaces
+  Practice: Describe a topic record and catch a missing title at compile time.
+- [ ] WD14 Union types and narrowing
+  Practice: Handle new, studying and done as a union of literal values.
+- [ ] WD15 Runtime checks for API data
+  Practice: Validate an unknown JSON value before treating it as a topic.
+
+* React
+- Course [[https://react.dev/learn][React · Quick start]]
+- [ ] WD16 Components and props
+  Practice: Render two topic cards from the same component using different props.
+- [ ] WD17 State and forms
+  Practice: Connect a controlled selector to a completion count.
+
+* Python backend and APIs
+- Course [[https://flask.palletsprojects.com/en/stable/quickstart/][Flask · Quickstart]]
+- Course [[https://flask.palletsprojects.com/en/stable/patterns/javascript/][Flask · JavaScript, fetch and JSON]]
+- Course [[https://flask.palletsprojects.com/en/stable/testing/][Flask · Testing]]
+- [ ] WD18 Flask routes and request parameters
+  Practice: Serve a sample topic by numeric ID in a practice app.
+- [ ] WD19 REST API contracts
+  Practice: Specify the method, path, JSON fields and status codes for reading and updating progress.
+- [ ] WD20 JSON responses and errors
+  Practice: Return a topic as JSON and a structured 404 for an unknown ID.
+- [ ] WD21 API input validation
+  Practice: Reject an invalid progress value and confirm the previous value survives.
+- [ ] WD22 Progress updates with PUT
+  Practice: Send the same update twice and verify that the final state is unchanged after the second request.
+- [ ] WD23 API integration tests
+  Practice: Use the Flask test client to save progress, read it back and check a rejected update.
+
+* Database integration
+- Course [[https://docs.python.org/3/library/sqlite3.html][Python · SQLite]]
+- [ ] WD24 SQLite and parameter binding
+  Practice: Read a topic by ID with a placeholder in a temporary database.
+- [ ] WD25 Transactions and rollback
+  Practice: Fail the second of two related writes and confirm neither was saved.
+- [ ] WD26 Schema migrations
+  Practice: Add a timestamp column to a copy and verify existing progress still loads.
+
+* Java and the JVM
+- Course [[https://dev.java/learn/][Dev.java · Tutorials]]
+- Course [[https://spring.io/guides/gs/rest-service/][Spring · REST service]]
+- [ ] WD27 Java compilation and the JVM
+  Practice: Compile and run a class that prints a topic summary.
+- [ ] WD28 Records and methods
+  Practice: Model a topic as a Java record with a method that formats its title.
+- [ ] WD29 Spring Boot REST API
+  Practice: Recreate the Flask read endpoint and compare JSON fields and missing-topic responses.
+
+* Web security
+- Course [[https://cheatsheetseries.owasp.org/][OWASP · Cheat sheets]]
+- [ ] WD30 Authentication and sessions
+  Practice: Diagram login, session renewal and logout for a sample learner.
+- [ ] WD31 Authorization and ownership
+  Practice: Write a test confirming one learner cannot edit another learner’s progress.
+- [ ] WD32 Browser security and request integrity
+  Practice: Explain where output escaping and CSRF protection belong in a progress form.
+- [ ] WD33 Secret management
+  Practice: Read a dummy secret from configuration and verify it stays out of logs.
+
+* Rust
+- Course [[https://doc.rust-lang.org/book/][The Rust Programming Language]]
+- [ ] WD34 Cargo and command-line programs
+  Practice: Build a CLI that prints a topic code supplied as an argument.
+- [ ] WD35 Ownership and borrowing
+  Practice: Pass a title to a function by reference and reuse it afterward.
+- [ ] WD36 Structs, enums and matching
+  Practice: Represent a topic and match on its progress state.
+- [ ] WD37 Result and file errors
+  Practice: Read a sample checklist and report a missing file without panicking.
+
+* Emacs Lisp
+- Course [[https://www.gnu.org/software/emacs/manual/html_node/eintr/][GNU · Introduction to Emacs Lisp]]
+- [ ] WD38 Expressions, lists and functions
+  Practice: Evaluate a function that formats a list of topic codes in a scratch buffer.
+- [ ] WD39 Interactive buffer commands
+  Practice: Write an interactive command that inserts a study heading in a temporary buffer.
+
+* Duckscript automation
+- Course [[https://github.com/sagiegurari/duckscript][Duckscript · Project guide]]
+- [ ] WD40 Duckscript variables and commands
+  Practice: Use the cargo-make scripting language to print a study reminder from two variables.
+
+* AI-assisted software engineering
+- Course [[https://docs.github.com/en/copilot/responsible-use/code-review][GitHub · Responsible use of Copilot agents]]
+- Course [[https://flask.palletsprojects.com/en/stable/testing/][Flask · Testing]]
+- [ ] WD41 Acceptance criteria
+  Practice: Specify what a learner should see when saving progress fails.
+- [ ] WD42 AI-assisted implementation
+  Practice: Request a minimal change for a failed save using a synthetic example and your criteria.
+- [ ] WD43 Reviewing generated changes
+  Practice: Read the diff and identify any change unrelated to the acceptance criteria.
+- [ ] WD44 Debugging a failed API request
+  Practice: Trace a simulated error from the Flask response to the browser’s progress display.
+- [ ] WD45 Regression tests and verification
+  Practice: Show a failed-save test failing before the fix and passing afterward. Explain why it passes.

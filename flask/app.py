@@ -3,7 +3,7 @@ from pathlib import Path
 
 from flask import Flask, abort, redirect, render_template, request, send_file, url_for
 
-from foundations import (LN_SOURCE, CS_SOURCE, ORIGINAL, PYTHON_SOURCE, SOURCE, MATH_SOURCE, PHYSICS_SOURCE,
+from foundations import (WD_SOURCE, LN_SOURCE, CS_SOURCE, ORIGINAL, PYTHON_SOURCE, SOURCE, MATH_SOURCE, PHYSICS_SOURCE,
                          read_notes, read_python, read_subject)
 from topics import CATEGORY, CATEGORY_NUMBER, Topic, build_topics
 
@@ -29,7 +29,7 @@ def update_progress(topics, number, status, checks, completed):
                 db.execute("INSERT OR REPLACE INTO study_progress VALUES (?, ?, ?)",
                            (topics[number].category, topics[number].title, status))
             saved = {(category, title): state for category, title, state in db.execute(
-                "SELECT category, title, status FROM study_progress WHERE category IN (1, 2, 3)")}
+                "SELECT category, title, status FROM study_progress WHERE category IN (1, 2, 3, 4)")}
             progress = {i: saved.get((topic.category, topic.title), "done" if topic.checked else "new")
                         for i, topic in topics.items()}
             titles = {topic.title for topic in topics.values()}
@@ -83,6 +83,11 @@ def linux_networking_notes():
     return send_file(LN_SOURCE, as_attachment=True)
 
 
+@app.get("/software-development.org")
+def software_development_notes():
+    return send_file(WD_SOURCE, as_attachment=True)
+
+
 def curriculum():
     sections, plan = read_notes()
     topics = build_topics(sections, plan)
@@ -104,7 +109,8 @@ def curriculum():
             base = topics.get(i, Topic(title, None, item["checked"], [], []))
             topics[i] = base._replace(code=item["code"], group=item["group"],
                                      links=tuple(item["links"]), courses=tuple(item["courses"]))
-    for category, source, prefix in ((2, CS_SOURCE, "CS"), (3, LN_SOURCE, "LN")):
+    for category, source, prefix in ((2, CS_SOURCE, "CS"), (3, LN_SOURCE, "LN"),
+                                     (4, WD_SOURCE, "WD")):
         for item in read_subject(source, prefix):
             topics[len(topics) + 1] = Topic(
                 item["title"], None, item["checked"], [], [], code=item["code"],

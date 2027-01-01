@@ -1,8 +1,8 @@
 (() => {
   const el = id => document.getElementById(id);
   const {rows, progress, selected, demo} = JSON.parse(el('atlas-data').textContent);
-  const categories = {1:'Physics Foundations', 2:'Computer Science', 3:'Linux and Networking'};
-  const subjects = {M:'Mathematics', F:'Physics', P:'Python', CS:categories[2], LN:categories[3]};
+  const categories = {1:'Physics Foundations', 2:'Computer Science', 3:'Linux and Networking', 4:'Software Development'};
+  const subjects = {M:'Mathematics', F:'Physics', P:'Python', CS:categories[2], LN:categories[3], WD:categories[4]};
   const subjectOf = n => n.code.replace(/\d.*$/, '');
   if (rows.some(n => subjectOf(n) === 'C')) subjects.C = 'Notes';
   const tracks = Object.fromEntries(Object.keys(subjects).map(key => [
@@ -106,6 +106,7 @@
       el('notebook').hidden = category !== 1;
       el('cs-source').hidden = category !== 2;
       el('ln-source').hidden = category !== 3;
+      el('wd-source').hidden = category !== 4;
     }
     el('subjects').hidden = category !== 1;
     const activeSubjects = Object.keys(subjects).filter(s => tracks[s][0].category === category);
@@ -130,7 +131,7 @@
       if (current.links.length) panel.append(make('h3','Further reading'),...current.links.map(r => resource(r,false)));
     } else {
       if (current.links.length) panel.append(make('h3','Subnodes'),...current.links.map(r => resource(r,false)));
-      if (current.courses.length) panel.append(make('h3',current.category === 2 ? 'Section reading' : 'Related courses'),...current.courses.map(r => resource(r,true)));
+      if (current.courses.length) panel.append(make('h3',current.category === 2 || current.category === 4 ? 'Section reading' : 'Related courses'),...current.courses.map(r => resource(r,true)));
     }
     const extra = el('extra');
     extra.replaceChildren();

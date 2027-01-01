@@ -44,6 +44,7 @@ def read_notes():
     return sections, plan
 
 
+WD_SOURCE = DIRECTORY.parent / "04-software-development" / "software-development.org"
 LN_SOURCE = DIRECTORY.parent / "03-linux-and-networking" / "linux-and-networking.org"
 CS_SOURCE = DIRECTORY.parent / "02-computer-science" / "computer-science.org"
 PYTHON_SOURCE = DIRECTORY / "python-for-ai.org"
@@ -62,7 +63,7 @@ def read_subject(path, prefix):
         elif match := re.fullmatch(r"- (?:Coursera|Course) \[\[(https://[^\]]+)\]\[([^\]]+)\]\]", line):
             courses.append(match.groups())
         elif line.startswith("- "):
-            match = re.fullmatch(r"- \[([ Xx])\] ((?:[PMF]|CS|LN)\d+) (.+)", line)
+            match = re.fullmatch(r"- \[([ Xx])\] ((?:[PMF]|CS|LN|WD)\d+) (.+)", line)
             if not group or not match or match[2] != f"{prefix}{len(items) + 1:02d}":
                 raise ValueError(f"Invalid checklist entry in {path.name}: {line}")
             items.append(dict(group=group, code=match[2], title=match[3],

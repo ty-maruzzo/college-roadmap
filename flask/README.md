@@ -1,4 +1,4 @@
-# Atlas · Physics Foundations, Computer Science, Linux and Networking
+# Atlas · Physics Foundations, Computer Science, Linux and Networking, Software Development
 
 Open atlas-demo.html in a browser for an independent demo. It starts with
 empty progress and saves in that browser where storage is available.
@@ -28,11 +28,16 @@ can change the shared record.
 
 ## Content
 
-The app reads all three category folders on each request. C2 contains 90 Computer Science topics in ten sections, with exercises and section readings. Open #CS01 through #CS90 or /topic/188 through /topic/277.
+The app reads all four category folders on each request. C2 contains 90 Computer Science topics in ten sections, with exercises and section readings. Open #CS01 through #CS90 or /topic/188 through /topic/277.
 
 C3 adds 55 Linux and Networking topics in ten sections with reading links.
 Open #LN01 through #LN55 or /topic/278 through /topic/332. Download the
-checklist at /linux-and-networking.org. Atlas now contains 332 topics.
+checklist at /linux-and-networking.org.
+
+C4 adds 45 Software Development topics in 12 sections with practice and readings.
+Open #WD01 through #WD45 or /topic/333 through /topic/377. Download the
+checklist at /software-development.org. Atlas now contains 377 topics.
+Use a practice copy and synthetic data for the API exercises in WD12 and WD18–23.
 
 C1 has 187 main topics across three subject views. Python has 52 nodes,
 mathematics 75 and physics 60. Each subject has its own short codes.
